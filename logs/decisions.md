@@ -69,3 +69,4 @@
 
 2026-12-11 R4 design worker: added authorized bonus S99d (prompts/R4/S99d.txt): a single broad recessed panel and plain stepped mouldings, reeded glass, short aged-brass D-pull. It removes medallions, studs and carving to offer a calmer buildable alternative in this highly patterned granite setting. Saved unchanged built-in imagegen output at outputs/R4/S99d_v1.png.
 - 11 Dec: R4 complete. 53 images (49 concepts + 4 helper bonuses L99a N99c S99d G99e); Astra blind: 30 PASS. Top: D04 9.4/9.1/9.4, L10, N08, M04, S03, S99d; glass G01/G99e/G02. Batches 1–2 helper runs dropped (websocket) after rendering; lead picked versions. Gallery: R4 theme first (53 cards, badges). Summary outputs/R4/ROUND4_SUMMARY.md. Quota: codex weekly used 11.0% (left 89%).
+- 11 Dec: owner said 'make it public'. Checked first: no GPS in images, commit email is GitHub noreply. Repo made public; GitHub Pages on main → https://karthik1117.github.io/main-door-designs/
