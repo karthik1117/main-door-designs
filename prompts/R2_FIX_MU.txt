@@ -1,0 +1,7 @@
+Images: Image 1 = outputs/R2_V_MU_v2.png. No other images.
+
+Edit Image 1. Keep EVERYTHING exactly the same (camera, granite, black bands, steps unlit, floor, the whole carved Murugan surround, peacocks, vel, rooster flags, leaf carving) except these three changes:
+1. The small electrical box on the granite at the upper left must be fully visible and uncovered: the top edge of the carved head panel sits just below it (shift the head panel's top edge down slightly if needed; keep it straight and square).
+2. The brass peacock-feather screens in the two side-lights become dark aged satin brass on a dark bronze backing: calm, low-shine, no bright gold glare; they still fully cover the glass.
+3. The door handle becomes a plain round solid-brass pull bar with a small lotus bud at each end (not a second vel), with a real brass key escutcheon below it.
+NEVER: any other change, light under the steps, an arched top.

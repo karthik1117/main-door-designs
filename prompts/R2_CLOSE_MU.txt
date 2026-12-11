@@ -1,0 +1,4 @@
+Images: Image 1 = outputs/R2_FIX_MU_v1.png. No other images.
+
+Using Image 1 as the exact design reference, make a photorealistic close-up photograph of the same door, taken by a person standing on the lower step, framing the door leaf from just above the lock rail to the top of the leaf plus the inner edges of both side-lights and a strip of the carved surround on each side. Show the real hand-carved teak (deep walnut-brown satin, visible grain, crisp tool marks, undercut relief) and the aged satin solid-brass pieces (handle, lock, knocker, studs, screens) at true scale, with real screws and fixings. Soft daylight from the open side on the right. Every carving, figure, brass piece and its position must match Image 1 exactly; nothing new added.
+NEVER: different carvings or figures, extra hardware, mirror-gold metal, text, people.

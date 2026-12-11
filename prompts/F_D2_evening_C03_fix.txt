@@ -1,0 +1,1 @@
+CORRECTION: keep EXACTLY the same camera position, angle and framing as Image 1 (do not swing to a side view). Both steps stay completely dark: no light on the treads' front edges, the risers or at the foot of the steps, and no bright spots on the floor at the base of the steps; the only floor reflections are faint ones of the wall light and the side-light glow.

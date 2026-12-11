@@ -1,0 +1,4 @@
+Images: Image 1 = outputs/approved/R2_FIX_CH.png. No other images.
+
+Using Image 1 as the exact design reference, make a zoomed-in, photorealistic detail photograph of the left side-light: the carved teak star jaali with small brass flowers seen through and behind the round horizontal bars of the door in Image 1, as if taken from about 60 cm away with a sharp 50 mm lens. Every carving, figure, pattern, brass piece and its position must match Image 1 exactly: do not add, remove, redesign or move anything. Show the finest real craftsmanship: hand-carved Burma teak in deep walnut-brown satin with visible grain, crisp chisel marks and clean undercuts; aged satin solid brass with soft highlights and darker recesses; real screw heads and fixings where brass meets wood. Soft natural daylight from the right. Crisp focus across the subject.
+NEVER: any design change, extra hardware, mirror-gold or plastic-looking metal, garbled faces or animals, text, people.

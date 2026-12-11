@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Main door: every image, every round</title>
+<style>
+body{margin:0;font:15px/1.4 system-ui,sans-serif;background:#1b1712;color:#f1e8da}
+header{position:sticky;top:0;background:#1b1712ee;padding:12px 16px;border-bottom:1px solid #4a3c2c;z-index:2}
+h1{font-size:18px;margin:0 0 8px}a{color:#e2b35b}
+.bar{display:flex;gap:8px;flex-wrap:wrap}.bar button,.bar input{background:#2c241b;color:#f1e8da;border:1px solid #5a4a36;border-radius:6px;padding:6px 10px;cursor:pointer}
+.bar button.on{background:#8a6a2c;color:#fff}
+h2{font-size:17px;margin:22px 16px 6px}h3{font-size:14px;margin:8px 16px;color:#c9b597}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;padding:0 16px}
+figure{margin:0;background:#2a221a;border-radius:8px;overflow:hidden;cursor:zoom-in}
+figure img{width:100%;height:260px;object-fit:cover;display:block;background:#000}
+figcaption{font-size:12px;padding:6px 8px;word-break:break-all}
+#lb{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;flex-direction:column;z-index:9}
+#lb img{max-width:96vw;max-height:88vh;object-fit:contain}#lb p{margin:8px}
+</style></head><body>
+<header><h1>Main door: every image, every round · <a href="gallery.html">curated gallery with scores →</a></h1>
+<div class="bar" id="bar"></div><div class="bar" style="margin-top:6px"><input id="q" placeholder="Filter by file name (e.g. CH, MU, GL, glass)"><button id="oth">Show other attempts</button></div></header>
+<main id="main"></main>
+<div id="lb"><img id="lbi" alt=""><p id="lbp"></p><p>Click anywhere or press Esc to close · ← → to move</p></div>
+<script src="all-images-data.js"></script>
+<script>
+const D=window.ALL_IMAGES.items;let round='All',showOther=false,list=[],idx=0;
+const rounds=['All',...new Set(D.map(i=>i.round))];
+const bar=document.getElementById('bar');
+rounds.forEach(r=>{const b=document.createElement('button');b.textContent=r+(r==='All'?'':' ('+D.filter(i=>i.round===r).length+')');b.onclick=()=>{round=r;render()};b.dataset.r=r;bar.appendChild(b)});
+document.getElementById('q').oninput=render;
+document.getElementById('oth').onclick=e=>{showOther=!showOther;e.target.classList.toggle('on',showOther);render()};
+function render(){
+ [...bar.children].forEach(b=>b.classList.toggle('on',b.dataset.r===round));
+ const q=document.getElementById('q').value.toLowerCase();
+ list=D.filter(i=>(round==='All'||i.round===round)&&(showOther||i.group!=='Other attempts')&&(!q||i.file.toLowerCase().includes(q)));
+ const m=document.getElementById('main');m.innerHTML='';let cur='',g;
+ list.forEach((it,n)=>{const key=it.round+' · '+it.group;if(key!==cur){cur=key;const h=document.createElement('h2');h.textContent=key;m.appendChild(h);g=document.createElement('div');g.className='grid';m.appendChild(g)}
+  const f=document.createElement('figure');f.innerHTML=`<img loading="lazy" src="${it.file}" alt="${it.name}"><figcaption>${it.file}</figcaption>`;f.onclick=()=>open(n);g.appendChild(f)});
+}
+function open(n){idx=n;const it=list[n];document.getElementById('lbi').src=it.file;document.getElementById('lbp').textContent=it.round+' · '+it.file;document.getElementById('lb').style.display='flex'}
+document.getElementById('lb').onclick=()=>document.getElementById('lb').style.display='none';
+document.onkeydown=e=>{const lb=document.getElementById('lb');if(lb.style.display!=='flex')return;if(e.key==='Escape')lb.style.display='none';if(e.key==='ArrowRight'&&idx<list.length-1)open(idx+1);if(e.key==='ArrowLeft'&&idx>0)open(idx-1)};
+render();
+</script></body></html>

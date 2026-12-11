@@ -1,0 +1,13 @@
+Images: Image 1 = inputs/R3_BASE_AS_BUILT_door_granite_steps_10Dec.png. No other images.
+
+Edit Image 1 into a clean, finished, photorealistic photograph of the same entrance. Keep the same camera position, angle, lens, framing and image shape. Change as little as possible.
+
+GRANITE WALL — KEEP EXACTLY AS IN IMAGE 1: fine-grained grey-green "salt and pepper" granite with tiny, even, dense speckles (grains about the size of a rice grain), the same grey-green colour and the same slabs and joints. No swirls, no loops, no wavy or flower-like patterns, no large blotches, no veins. The glossy black horizontal bands stay exactly where they are, the same thickness and number.
+KEEP EXACTLY: the carved teak door frame with its two barred side-lights (same size, place, bars and carving); the two black granite steps with their grey-speckled risers, same shape, size and position; the glossy black veined floor slabs and joints; the yellow-green plastered beam at top right; the compound wall and trees on the right.
+CHANGE ONLY:
+1. The step LED strips are switched OFF: no light anywhere under the step nosings, on the risers or on the floor at their foot. The steps are lit only by the daylight like the rest of the scene.
+2. The temporary plywood shutter and everything inside the house (cement bags, bucket, papers, tools) are replaced by one closed, plain, flat, matt light-brown teak door leaf that fills the door opening, with no carving, no handle and no hardware (a placeholder to be designed later). Behind the side-light bars: a plain dark interior, nothing visible.
+3. The building debris on the ground at the right (bricks, bags, pipes, rubble) is removed; bare tidy earth stays.
+4. The splashes of white paint on the black floor are cleaned off.
+LIGHT: soft bright daylight, as in Image 1.
+NEVER: a different door frame, new carving, any light under the steps, text, people, extra doors or windows, a change to the granite pattern.

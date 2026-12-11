@@ -1,0 +1,4 @@
+Images: Image 1 = outputs/R3/PLUS_MU_v1.png. No other images.
+
+Edit Image 1: change ONLY the two side-lights. Remove the brass peacock-feather screens; the installed round horizontal bars stay visible in front, and behind them each side-light is filled with ONE sheet of toughened laminated glass: sandblasted frosted glass with a clear-line kolam pattern. Daylight look; the glass is seen from outside with a dim interior behind it. Everything else stays exactly as in Image 1: the camera, crop, carved surround, door leaf, handle, granite, black bands, the two unlit steps and the floor.
+NEVER: light under the steps, glowing lights, any other change, text, people.

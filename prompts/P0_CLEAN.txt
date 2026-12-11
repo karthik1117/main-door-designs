@@ -1,0 +1,8 @@
+Images: Image 1 = inputs/R1_BASE_WIDE_site_main_door.png (for CLEAN-1), or inputs/B1_BASE_CLOSE_site_door_crop.png / inputs/R0_NEW_front_door_straight.* (for CLEAN-2). No other images.
+
+Edit Image 1, a site photo of the front wall of a new South Indian house under its verandah, into a clean, finished, photorealistic photograph. Keep the same camera, framing and image shape.
+REMOVE: the ladder, the white pipes on the wall, the hose, the padlock, gravel, sand heaps and debris.
+FINISH: the brick wall and the concrete band become smooth light-grey fine-textured plaster; a black granite band runs along the bottom of the wall; the verandah floor is matt dark-grey granite; the raised sill under the door unit is topped with black granite.
+KEEP EXACTLY: the existing wooden door unit (the single door in the middle and a barred side-light on each side) in the same place near the right end of the wall, the same size and look; the wall end on the right with the open side, compound wall and trees beyond; the concrete beam at the top right.
+LIGHT: soft bright daylight.
+NEVER: a new or different door, text, people, extra windows or doors.

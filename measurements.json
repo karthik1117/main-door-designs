@@ -1,0 +1,18 @@
+{
+  "_note": "Inches. TBC = estimated from the site photo R1 (wide lens): measure on site before cutting. See OWNER_TO_MEASURE.md.",
+  "unit_w":          {"value": 72, "status": "OWNER", "how": "owner: about 6 ft overall"},
+  "unit_h":          {"value": 80, "status": "TBC", "how": "photo looks ~6.5-7 ft"},
+  "sidelight_w":     {"value": 13, "status": "TBC", "how": "owner: 1-1.5 ft incl. frame; photo ~13 in clear"},
+  "frame_member":    {"value": 3.5, "status": "TBC", "how": "existing inner frame members"},
+  "door_w":          {"value": 32, "status": "TBC", "how": "derived: 72 - 2x13 - 4x3.5 = 32 (photo agrees ~32). 11 in side-lights give 36"},
+  "door_h":          {"value": 76, "status": "TBC", "how": "unit_h - head member - sill"},
+  "ceiling_h":       {"value": 126, "status": "TBC", "how": "elevation kit: floor to ceiling 10 ft 6 in"},
+  "sill_h":          {"value": 6, "status": "TBC", "how": "unit bottom above finished floor"},
+  "right_return":    {"value": 7, "status": "TBC", "how": "wall from the unit's right edge to the wall end"},
+  "casing_w":        {"value": 6, "status": "PROPOSED", "how": "carved outer casing; right side max = right_return"},
+  "crown_h":         {"value": 22, "status": "PROPOSED", "how": "carved crown above the casing head; keep >= 6 in below ceiling"},
+  "casing_head_h":   {"value": 8, "status": "PROPOSED", "how": "carved head/lintel band of the casing"},
+  "granite_g1_w":    {"value": 4, "status": "PROPOSED", "how": "slim black granite frame"},
+  "handle_h":        {"value": 39, "status": "RULE", "how": "lock/handle centre 36-41 in from finished floor"},
+  "threshold_h":     {"value": 2, "status": "PROPOSED", "how": "raised padi"}
+}
