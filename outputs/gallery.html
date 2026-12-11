@@ -67,7 +67,7 @@ table{border-collapse:collapse;width:100%;font-size:12px}td{border-top:1px solid
 <script src="gallery-data.js"></script>
 <script>
 const D=window.GALLERY||{designs:[],rejected:[],badges:[]};
-const THEMES={R3:'Round 3 (zooms, refined, simple)',R2:'Round 2 (owner feedback)',FIN:'Final round (Dec)',SYS:'Door systems',GR:'Granite options',SL:'Side-light grills',LK:'Locks',LT:'Lighting'};
+const THEMES={R4:'Round 4 (49+ designs, glass)',R3:'Round 3 (zooms, refined, simple)',R2:'Round 2 (owner feedback)',FIN:'Final round (Dec)',SYS:'Door systems',GR:'Granite options',SL:'Side-light grills',LK:'Locks',LT:'Lighting'};
 let fav=[];try{fav=JSON.parse(localStorage.getItem('doorFav')||'[]')}catch(e){}
 const saveFav=()=>{try{localStorage.setItem('doorFav',JSON.stringify(fav))}catch(e){}};
 const st={theme:'ALL',rec:false,fav:false,pass:false,sort:'id'};
@@ -109,7 +109,7 @@ function card(d){
 function render(){
   let L=D.designs.filter(d=>(st.theme==='ALL'||code(d)===st.theme)&&(!st.rec||d.recommended)&&(!st.pass||d.passed!==false)&&(!st.fav||fav.includes(d.id)));
   L.sort(st.sort==='score'?(a,b)=>(b.overall||0)-(a.overall||0):(a,b)=>a.id.localeCompare(b.id));
-  L.sort((a,b)=>((code(b)==='R3')*4+(code(b)==='R2')*2+(code(b)==='FIN'))-((code(a)==='R3')*4+(code(a)==='R2')*2+(code(a)==='FIN'))); // round 2 first, then final round
+  L.sort((a,b)=>((code(b)==='R4')*8+(code(b)==='R3')*4+(code(b)==='R2')*2+(code(b)==='FIN'))-((code(a)==='R4')*8+(code(a)==='R3')*4+(code(a)==='R2')*2+(code(a)==='FIN'))); // round 2 first, then final round
   const g=$('#grid');g.innerHTML='';
   if(!L.length)g.innerHTML='<div class="empty">No designs match yet.</div>';
   L.forEach(d=>g.appendChild(card(d)));

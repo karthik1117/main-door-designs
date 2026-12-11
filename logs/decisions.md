@@ -65,3 +65,7 @@
 - New folder outputs/R4/ (same rule as R3). 49 concepts in research/round4/CONCEPTS.md, prompts in prompts/R4/. Every design now specifies side-light GLASS (bars in front), no brass screens. Prompts add a CAMERA LOCK and ONE LEAF line (R3 drift and double-door reads).
 - 5 Codex gpt-6.2-sol helpers (low), each may reword a failing prompt within its concept and add ONE bonus design of its own (<ID>x).
 - 11 Dec: batch 4 (S01–S10) failed at start: gpt-6.2-sol at capacity; relaunched on gpt-6.1-sol (low).
+- 11 Dec: first single 1.2 GB push hit the 30-min background limit (upload ~0.5 MB/s). Re-done as batched commits: docs/prompts/logs/inputs pushed; image folders pushing one commit each.
+
+2026-12-11 R4 design worker: added authorized bonus S99d (prompts/R4/S99d.txt): a single broad recessed panel and plain stepped mouldings, reeded glass, short aged-brass D-pull. It removes medallions, studs and carving to offer a calmer buildable alternative in this highly patterned granite setting. Saved unchanged built-in imagegen output at outputs/R4/S99d_v1.png.
+- 11 Dec: R4 complete. 53 images (49 concepts + 4 helper bonuses L99a N99c S99d G99e); Astra blind: 30 PASS. Top: D04 9.4/9.1/9.4, L10, N08, M04, S03, S99d; glass G01/G99e/G02. Batches 1–2 helper runs dropped (websocket) after rendering; lead picked versions. Gallery: R4 theme first (53 cards, badges). Summary outputs/R4/ROUND4_SUMMARY.md. Quota: codex weekly used 11.0% (left 89%).

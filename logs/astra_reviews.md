@@ -680,3 +680,52 @@ Across the ten views, the black wall bands, two steps and upper-left electrical 
 | MU jamb | No | The bird and plume remain identifiable, but the bird’s tail and the foliage at its feet are redrawn. |
 
 **Option sheets, in preference order.** Side-lights: 2 (kolam), 5 (straight rods), 7 (leaf stem). Avoid 8 because its exposed coloured panes conflict with the covered-glass brief. Handles: 1 (bud), 6 (vel), 9 (twist). Avoid 7 because the suspended bell occupies the grip opening. Brass: 7 (lotus band), 9 (beaded trim), 2 (bell rail). Item 1 is unsuitable below 900 mm because it depicts a deity.
+
+## R4 part B (blind, gpt-6.2-astra low, 11 Dec)
+| File | Looks | Realism | Build | Label | Flaw |
+|---|---:|---:|---:|---|---|
+| N02_v1 | 8.4 | 8.8 | 9.1 | NOT PASSED | Bright cow plaque and carved herd above compete. |
+| N03_v2 | 8.7 | 8.3 | 8.7 | NOT PASSED | Inward-sweeping birds give an arched silhouette; tiny brass leaves stipple. |
+| N04_v2 | 8.3 | 8.7 | 9.2 | NOT PASSED | Mid-leaf stud row separates plaque from handle. |
+| N05_v1 | 8.2 | 8.7 | 8.9 | NOT PASSED | Projecting crown and corner brackets heavy over narrow side-lights. |
+| N06_v1 | 8.8 | 8.8 | 9.0 | PASS | Central crown ornament crowds the garlands. |
+| N07_v1 | 8.2 | 8.9 | 9.3 | NOT PASSED | Central stile + paired panels read as two narrow doors. |
+| N08_v1 | 9.2 | 9.0 | 9.3 | PASS | Bars cut across pale lotus glass. |
+| N99c_v1 | 8.9 | 9.3 | 9.6 | PASS | Small crown fan hard to tell from scrollwork. |
+| M01_v1 | 8.7 | 8.6 | 9.0 | PASS | Animals crowd the central figure. |
+| M02_v1 | 8.8 | 8.8 | 8.8 | NOT PASSED | Lakshmi's hands/ornaments lost in deep surround. |
+| M03_v1 | 8.6 | 8.3 | 8.8 | NOT PASSED | Brass inset evenly dull; lotus relief flat. |
+| M04_v1 | 9.0 | 9.1 | 9.4 | PASS | Latch interrupts right stud line. |
+| M05_v1 | 8.4 | 8.6 | 9.2 | NOT PASSED | Shallow motif fades into honey leaf. |
+| M06_v1 | 8.7 | 8.6 | 9.0 | PASS | Bright crown emblem pulls eye from Lakshmi plaque. |
+
+Glass: G01 8.9/9.1/9.6 medium PASS (blue reflection upper left) · G02 8.7/8.8/9.3 high PASS (bars hide fine florals) · G03 8.3/8.6/8.9 high NOT PASSED (bars break lotus) · G04 8.6/9.2/9.6 low PASS (silhouettes show) · G05 8.2/8.6/9.1 medium NOT PASSED (competes with brass) · G06 8.5/8.8/9.2 high PASS (dense grid) · G99e 8.8/9.0/9.5 medium PASS (panes uneven) · G07 8.8/9.0/9.1 PASS (bar crosses bell on sample 10).
+Top doors: N08, M04, N99c. Top glass: G01, G99e.
+
+## R4 part A (blind, gpt-6.2-astra low, 11 Dec)
+| File | Looks | Realism | Build | Label | Flaw |
+|---|---:|---:|---:|---|---|
+| L01_v1 | 8.8 | 8.7 | 9.1 | PASS | Two identical brass lotuses repetitive below kalasha. |
+| L02_v2 | 8.9 | 9.0 | 9.3 | PASS | Bell tip of pull crowds the keyhole. |
+| L03_v1 | 9.1 | 8.3 | 8.8 | NOT PASSED | Saturated green glass flat, competes with carving. |
+| L04_v1 | 8.2 | 9.0 | 9.6 | NOT PASSED | Rosettes stop halfway; lower leaf empty. |
+| L05_v2 | 8.5 | 8.7 | 9.2 | PASS | Pull mount nearly touches plaque corner. |
+| L06_v2 | 8.6 | 8.7 | 9.1 | PASS | Lotus repeated 3x; orange glass lotuses pull the eye. |
+| L07_v1 | 9.1 | 9.0 | 9.3 | PASS | Frosted bands make glass look pieced. |
+| L08_v1 | 8.1 | 8.2 | 9.0 | NOT PASSED | Amber glass near-opaque, overpowers crown. |
+| L09_v2 | 8.2 | 8.6 | 8.8 | NOT PASSED | Two bell rows crowd door head; swing clearance unclear. |
+| L10_v2 | 9.2 | 9.1 | 9.5 | PASS | Brass lotus undersized. |
+| L11_v1 | 8.9 | 8.9 | 9.1 | PASS | Calf merges with tree trunk. |
+| L12_v1 | 7.9 | 8.3 | 8.6 | NOT PASSED | Oversized knocker overlaps panels; bosses crowd lever. |
+| L99a_v1 | 8.3 | 8.7 | 9.4 | NOT PASSED | Swans only top panes; blank frosted glass below. |
+| D01_v1 | 9.0 | 9.0 | 9.3 | PASS | SNC order correct; heavy lower mouldings. |
+| D02_v1 | 8.7 | 8.6 | 9.0 | PASS | Bars cut through blue feather eyes. |
+| D03_v1 | 8.9 | 8.9 | 9.2 | PASS | Pull competes with deity panel border. |
+| D04_v1 | 9.4 | 9.1 | 9.4 | PASS | Feather etching in glass disappears behind bars. |
+| D05_v1 | 7.9 | 8.3 | 8.7 | NOT PASSED | Bells everywhere; central bell swing clearance. |
+| D06_v1 | 8.6 | 9.2 | 9.6 | PASS | Lower leaf bare. |
+| N01_v1 | 8.5 | 8.6 | 9.1 | PASS | Elephant heads crowd the pull. |
+Top 3: D04, L10, L07.
+
+## R4 part C simple (blind, gpt-6.2-astra low, 11 Dec)
+S01 8.8/8.9/9.6 PASS · S02 8.2/8.2/9.1 NOT · S03 9.2/8.7/9.4 PASS · S04 8.6/8.8/9.3 PASS · S05 7.8/8.1/8.7 NOT · S06 7.7/8.4/9.2 NOT · S07 7.8/8.6/8.9 NOT · S08 8.7/8.6/9.2 PASS · S09 8.0/8.6/8.5 NOT · S10 8.1/9.0/9.5 NOT · S99d 9.0/9.3/9.7 PASS. Top: S03, S99d, S01. Flaws as in research/round4/scores.tsv.

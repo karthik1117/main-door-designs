@@ -631,3 +631,51 @@ Built-in imagegen edits of outputs/R2_CLEAN-4_v3.png, saved unchanged. These are
 - S01 v1: self-check acceptable. One closed six-panel leaf, real knob/keyhole, square head, glass behind round rods; camera/steps/floor edge retained by eye. Flaw: ornate knob is busier than the restrained surround.
 - S02 v1: self-check acceptable. One closed leaf, pull and cylinder, square head, bronze fluted glass behind round rods; close camera and unlit steps retained. Flaw: outer casing is wider and visually heavier than the simple leaf.
 - S03 v1: self-check acceptable. One closed leaf, pull and cylinder, square dentil head, frosted glass behind rods; camera/steps/floor edge retained. Flaw: Om sits below requested eye level.
+- S04 v1: self-check acceptable. One two-panel leaf with D-pull/cylinder; square dentil head and frosted bordered glass behind round bars. Camera, steps and floor edge retained. Flaw: kalasha sits lower than eye level.
+- S05 v1: self-check acceptable. One solid routed leaf with brass pull/cylinder; reeded glass behind round bars, square head, no step lighting; camera and steps retained. Flaw: diamond grooves make the leaf comparatively busy.
+- S06 v1: self-check acceptable. One closed studded leaf with ring/cylinder; square head, amber glass behind round bars; camera and unlit steps retained. Flaw: amber glass colour is rather strong.
+
+## R4 lead check: batch 1 (research/screens/R4_b1.jpg). Helper run dropped (websocket timeout) after finishing all renders; lead picked versions. Camera held on all ✓.
+- Picks: L05 v2 (largest, clearest brass Lakshmi plaque; v1/v3 rejected), L09 v2 (v1 leaf has a centre joint → double-door read), L10 v2 (v1 pull overlaps lotus).
+- L01 Gaja Lakshmi procession + brass kalasha: rich and balanced. Flaw: crown figures small for 450 mm panel.
+- L02 Lakshmi + Kamadhenu + lamps, brass sun medallion: Flaw: jamb beads chunky/repetitive.
+- L03 tree of life leaf + green back-painted glass: most striking. Flaw: green glass very saturated; leaf carving very busy.
+- L04 Ashta Lakshmi band: niches tiny, deities unreadable. Flaw: brass stud grid looks sparse.
+- L05 brass Lakshmi plaque + elephant procession: Flaw: plaque reads slightly flat/printed.
+- L06 2x3 panel leaf + stained lotus glass: Flaw: 2-column grid risks double-door read.
+- L07 swans: elegant calm. Flaw: crown thin, side-light etch hard to see.
+- L08 brass Gaja frieze + diagonal studded leaf + amber glass: Flaw: amber glass orange; leaf studs heavy.
+- L09 lamps & bells: Flaw: bell row crowds the door head.
+- L10 Lakshmi crown, calm leaf: Flaw: leaf a bit bare.
+- L99a (helper bonus, elephants + Lakshmi + kalasha, swan glass): Flaw: honey teak colour lighter than all other woodwork; crown sparse.
+
+## R4 lead check: batch 2 (research/screens/R4_b2.jpg). Helper run dropped (websocket timeout) after all 10 renders; no bonus D99b. Lead picked versions.
+- Picks: L11 v1, D01 v1 (v2 camera crept), D04 v1 (v2 camera crept), D05 v1 (v2 zoomed in).
+- L11 Lakshmi + cows + tulasi, carved cow-and-calf leaf: warm, family feel. Flaw: tulasi planters tiny at crown ends.
+- L12 Grand Chettinad: richest of round. Flaw: 2-column brass panel grid with centred knocker risks a double-door read; yali brackets project past the casing.
+- D01 Tirumala SNC (discus, namam, conch order OK, not mirrored): Flaw: symbols small; leaf plain.
+- D02 Murugan + stained peacock-eye glass: rich. Flaw: blue glass eyes look like plastic gems.
+- D03 Vinayaka crown + brass Lakshmi leaf: Flaw: Vinayaka small and close to elephants.
+- D04 Venugopala + cows + feather leaf: Flaw: Krishna figure tiny in the crown.
+- D05 Nandi + bells: Flaw: brass bells hang INSIDE the side-lights (brief said glass only); bell row on leaf crowds.
+- D06 Dasavatara band: niches too small to read avatars. Flaw: calmest D, may feel plain.
+- N01 elephant procession + brass elephant heads: Flaw: two heads read like a pair of knockers, cartoonish.
+- N02 Kamadhenu pastoral + brass cow plaque: Flaw: crown trees flatten into background.
+- S07 v1: self-check acceptable with concept deviation. One closed leaf with pull/cylinder, square head, clear fluted glass behind round bars; camera/steps retained. Flaw: flutes read as applied rounded battens rather than cut grooves.
+- S08 v1: self-check failed: bars removed to reveal etched lotus. S08 v2: self-check failed: a bar bends around etched lotus. S08 v3: self-check acceptable, straight rods in front of etching, one closed leaf and real lever/cylinder; square top, camera/steps retained. Flaw: brass bead border migrated to the medallion rather than outlining the leaf. Kept v3; v1/v2 moved to outputs/R4/rejected/.
+- S09 v1: self-check acceptable. One closed two-panel leaf, square head, bell row and bell pull/cylinder; frosted glass behind straight round bars; camera/steps retained. Flaw: hanging bell pull lacks a rigid grasp.
+- S10 v1: self-check failed: unsolicited floral carving makes it too busy. S10 v2: self-check acceptable, plain panels and modest brass hardware, single leaf, square dentil head, glass with fine embedded mesh behind bars; camera and unlit steps retained. Flaw: bosses sit awkwardly within the plain panel fields. Kept v2; v1 moved to outputs/R4/rejected/.
+- S99d v1 bonus: self-check acceptable. One broad recessed panel and plain casing, real D-pull/cylinder, reeded glass behind round bars, square head; original close camera, unlit steps and floor edge retained. Flaw: broad plain panel shows a strong grain patch low on the leaf. Built-in imagegen edit saved unchanged.
+
+## R4 lead check: batch 4 simple (research/screens/R4_b4.jpg), gpt-6.1-sol. Camera held on all 11 ✓ (R3 simple drift fixed).
+- S01 six-panel: classic, honest. Flaw: plain casing reads builder-grade.
+- S02 flush + brass lines + black pull: modern. Flaw: casing heavy vs leaf.
+- S03 Om: clean. Flaw: Om a bit low/large.
+- S04 two-panel + kalasha: RISK two tall panels read as a pair of doors.
+- S05 diagonal grooves: Flaw: grooves busy over whole leaf.
+- S06 Kerala studs + amber: Flaw: amber glass orange.
+- S07 tambour: Flaw: flutes look like applied battens.
+- S08 lotus medallion (v3): elegant. Flaw: medallion ring brass looks thin.
+- S09 bell rail: RISK two tall panels read as a pair.
+- S10 corner plates: Flaw: bosses scattered.
+- S99d (helper bonus, plain framed slab): calmest. Flaw: too plain for a main door.

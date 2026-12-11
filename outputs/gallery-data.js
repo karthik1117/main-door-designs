@@ -1,7 +1,1611 @@
 // Paths are relative to outputs/. Every published view is shown.
 window.GALLERY = {
-  "generated": "2026-12-11 \u00b7 ROUND 3 first (folder outputs/R3), then round 2, final round, November",
+  "generated": "2026-12-11 \u00b7 ROUND 4 first (outputs/R4: 49 concepts + helper bonuses + glass), then round 3, round 2, final round, November",
   "designs": [
+    {
+      "id": "R4-S99d",
+      "theme": "R4",
+      "name": "S99d \u00b7 Helper bonus: plain framed slab",
+      "file": "R4/S99d_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Helper bonus. Leaf: . Side-light glass:",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 9.0,
+        "realism": 9.3,
+        "build": 9.7
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Short pull undersized against the tall panel."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-D04",
+      "theme": "R4",
+      "name": "D04 \u00b7 Venugopala and cows",
+      "file": "R4/D04_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": true,
+      "badges": [
+        "\ud83c\udfc6 Round 4 best looks"
+      ],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Deity-led. Leaf: upper panel with one large carved peacock feather with a brass eye; plain lower panels. Side-light glass: clear fluted glass with a single etched peacock feather in each pane",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 9.4,
+        "realism": 9.1,
+        "build": 9.4
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Feather etching in glass disappears behind bars; Krishna small."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-N99c",
+      "theme": "R4",
+      "name": "N99c \u00b7 Helper bonus: calm fan-crown casing",
+      "file": "R4/N99c_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Helper bonus. Leaf: . Side-light glass:",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.9,
+        "realism": 9.3,
+        "build": 9.6
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Small crown fan hard to tell from scrollwork; leaf plain."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L10",
+      "theme": "R4",
+      "name": "L10 \u00b7 Lakshmi crown, calm everything else",
+      "file": "R4/L10_v2.png",
+      "passed": true,
+      "overall": null,
+      "recommended": true,
+      "badges": [
+        "\ud83e\udeb7 Best Lakshmi"
+      ],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: smooth teak leaf with two fine horizontal brass inlay lines and a brass lotus escutcheon. Side-light glass: clear vertically fluted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 9.2,
+        "realism": 9.1,
+        "build": 9.5
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Brass lotus undersized."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-G01",
+      "theme": "R4",
+      "name": "G01 \u00b7 clear vertically fluted (reeded) glass",
+      "file": "R4/G01_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": true,
+      "badges": [
+        "\ud83e\ude9f Best glass"
+      ],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Glass study. Leaf: (as PLUS_MU). Side-light glass: clear vertically fluted (reeded) glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.9,
+        "realism": 9.1,
+        "build": 9.6
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Blue reflection upper left (privacy medium)."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-N08",
+      "theme": "R4",
+      "name": "N08 \u00b7 Lotus throughout",
+      "file": "R4/N08_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": true,
+      "badges": [
+        "\ud83c\udf38 Best no-deity"
+      ],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "No deity, rich. Leaf: upper panel with a large cast brass lotus 400 mm; plain lower panels. Side-light glass: frosted glass with one clear-etched lotus on a long stem",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 9.2,
+        "realism": 9.0,
+        "build": 9.3
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Bars cut across pale lotus glass."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-M04",
+      "theme": "R4",
+      "name": "M04 \u00b7 Carved bases and crown, studded leaf",
+      "file": "R4/M04_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": true,
+      "badges": [
+        "\ud83d\udd00 Best mixed"
+      ],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Mixed. Leaf: leaf with brass studs along a moulded border. Side-light glass: reeded glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 9.0,
+        "realism": 9.1,
+        "build": 9.4
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Latch interrupts right stud line."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L07",
+      "theme": "R4",
+      "name": "L07 \u00b7 Lakshmi and swans",
+      "file": "R4/L07_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": true,
+      "badges": [
+        "\ud83e\udda2 Lakshmi runner-up"
+      ],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: plain teak with an inlaid brass line border; at eye level a cast brass hamsa-pair centrepiece. Side-light glass: clear glass with an etched hamsa border, frosted lower third",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 9.1,
+        "realism": 9.0,
+        "build": 9.3
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Frosted bands make side-light glass look pieced."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-D06",
+      "theme": "R4",
+      "name": "D06 \u00b7 Dasavatara band",
+      "file": "R4/D06_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Deity-led. Leaf: calm teak leaf with a raised moulded border and one brass lotus. Side-light glass: frosted glass with a clear border line",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.6,
+        "realism": 9.2,
+        "build": 9.6
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Avatars too small to read; lower leaf bare."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-G04",
+      "theme": "R4",
+      "name": "G04 \u00b7 light bronze tinted laminated glass",
+      "file": "R4/G04_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Glass study. Leaf: (as PLUS_MU). Side-light glass: light bronze tinted laminated glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.6,
+        "realism": 9.2,
+        "build": 9.6
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Interior silhouettes show (privacy low)."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S01",
+      "theme": "R4",
+      "name": "S01 \u00b7 Classic six-panel teak",
+      "file": "R4/S01_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: classic six raised panels. Side-light glass: clear fluted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.8,
+        "realism": 8.9,
+        "build": 9.6
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Broad middle rails crowd the six panels around the knob."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-D01",
+      "theme": "R4",
+      "name": "D01 \u00b7 Tirumala Shankha-Namam-Chakra",
+      "file": "R4/D01_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Deity-led. Leaf: upper panel with a brass lotus medallion; lower two moulded panels. Side-light glass: frosted glass with clear-etched lotus creeper",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 9.0,
+        "realism": 9.0,
+        "build": 9.3
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "SNC order correct; symbols small; heavy lower mouldings."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-G99e",
+      "theme": "R4",
+      "name": "G99e \u00b7 Helper bonus glass: graduated sandblasted dots",
+      "file": "R4/G99e_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Helper bonus. Leaf: . Side-light glass:",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.8,
+        "realism": 9.0,
+        "build": 9.5
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Panes uneven left vs right (privacy medium)."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S03",
+      "theme": "R4",
+      "name": "S03 \u00b7 Teak with small brass Om",
+      "file": "R4/S03_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": true,
+      "badges": [
+        "\ud83c\udf3f Best simple"
+      ],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: smooth teak with a brass Om symbol 150 mm at eye level and a thin brass border. Side-light glass: acid-frosted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 9.2,
+        "realism": 8.7,
+        "build": 9.4
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Pull nearly touches the fine brass border."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L02",
+      "theme": "R4",
+      "name": "L02 \u00b7 Lakshmi and Kamadhenu",
+      "file": "R4/L02_v2.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: upper panel with a round brass sun-lotus medallion 350 mm; three plain moulded panels below. Side-light glass: clear vertically fluted (reeded) glass with a light bronze tint",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.9,
+        "realism": 9.0,
+        "build": 9.3
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Bell tip of pull crowds the keyhole."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-D03",
+      "theme": "R4",
+      "name": "D03 \u00b7 Vinayaka above, Lakshmi on the door",
+      "file": "R4/D03_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Deity-led. Leaf: upper square panel with a brass Lakshmi plaque; lower plain raised panels. Side-light glass: frosted glass with clear-etched lotus vine",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.9,
+        "realism": 8.9,
+        "build": 9.2
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Pull competes with deity panel border."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L11",
+      "theme": "R4",
+      "name": "L11 \u00b7 Lakshmi, cows and tulasi",
+      "file": "R4/L11_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: upper panel with a carved cow and calf under a tree; lower plain panels. Side-light glass: frosted glass with clear-etched tulasi leaves",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.9,
+        "realism": 8.9,
+        "build": 9.1
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Calf merges with tree trunk."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-G07",
+      "theme": "R4",
+      "name": "G07 \u00b7 Ten-glass sample board",
+      "file": "R4/G07_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Glass study. Leaf: \u2013. Side-light glass: all ten options side by side",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.8,
+        "realism": 9.0,
+        "build": 9.1
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Bar crosses bell on sample 10."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-G02",
+      "theme": "R4",
+      "name": "G02 \u00b7 acid-frosted white glass with a clear-et",
+      "file": "R4/G02_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Glass study. Leaf: (as PLUS_MU). Side-light glass: acid-frosted white glass with a clear-etched lotus creeper",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.7,
+        "realism": 8.8,
+        "build": 9.3
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Bars hide fine florals (privacy high)."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S04",
+      "theme": "R4",
+      "name": "S04 \u00b7 Two-panel with brass kalasha",
+      "file": "R4/S04_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: two tall raised panels with a small brass kalasha between them at eye level. Side-light glass: frosted glass with a clear border",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.6,
+        "realism": 8.8,
+        "build": 9.3
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Dense jamb carving and bars outshine the small kalasha; two tall panels (lead: may read as a pair)."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L01",
+      "theme": "R4",
+      "name": "L01 \u00b7 Gaja Lakshmi grand procession",
+      "file": "R4/L01_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: upper large panel with a cast brass purna kalasha (pot, mango leaves and coconut) as the centrepiece; two plain raised panels below, each with one brass lotus boss. Side-light glass: acid-frosted white with a clear-etched lotus creeper line along the edges",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.8,
+        "realism": 8.7,
+        "build": 9.1
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Two identical brass lotuses repetitive below kalasha."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-N06",
+      "theme": "R4",
+      "name": "N06 \u00b7 Kalasha and mango-leaf thoranam",
+      "file": "R4/N06_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "No deity, rich. Leaf: upper panel with a brass purna kalasha centrepiece; lower plain panels. Side-light glass: frosted glass with clear-etched mango leaves",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.8,
+        "realism": 8.8,
+        "build": 9.0
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Central crown ornament crowds the garlands."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-G06",
+      "theme": "R4",
+      "name": "G06 \u00b7 sandblasted frosted glass with a clear-l",
+      "file": "R4/G06_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Glass study. Leaf: (as PLUS_MU). Side-light glass: sandblasted frosted glass with a clear-line kolam pattern",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.5,
+        "realism": 8.8,
+        "build": 9.2
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Loops + bars form a dense grid (privacy high)."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S08",
+      "theme": "R4",
+      "name": "S08 \u00b7 Single lotus medallion",
+      "file": "R4/S08_v3.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: smooth teak with one carved lotus medallion 400 mm on the upper half and a brass bead border. Side-light glass: frosted glass with clear-etched lotus",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.7,
+        "realism": 8.6,
+        "build": 9.2
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Bars cut through etched side-light lotuses."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L05",
+      "theme": "R4",
+      "name": "L05 \u00b7 Brass Lakshmi on the door",
+      "file": "R4/L05_v2.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: upper square panel holding a hammered brass repousse plaque of seated Lakshmi in a square brass frame (above 1.2 m); lower half two plain raised panels. Side-light glass: light bronze tinted laminated glass with a fine woven brass mesh sealed inside",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.5,
+        "realism": 8.7,
+        "build": 9.2
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Pull mount nearly touches plaque corner."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L06",
+      "theme": "R4",
+      "name": "L06 \u00b7 Lakshmi, Nandi and cows",
+      "file": "R4/L06_v2.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: 2 by 3 grid of carved panels: lotus, kalasha, conch, chakra-free lotus, lamp, lotus (one motif per panel, calm). Side-light glass: leaded stained glass in brass came: one tall lotus on a stem in muted amber, sage green and clear",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.6,
+        "realism": 8.7,
+        "build": 9.1
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Lotus repeated 3x; orange glass lotuses pull the eye."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-D02",
+      "theme": "R4",
+      "name": "D02 \u00b7 Murugan vel and peacocks, glass",
+      "file": "R4/D02_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Deity-led. Leaf: upper panel with two peacocks facing a tall brass vel; two tall carved feather panels below. Side-light glass: leaded stained glass in brass came: peacock-feather eyes in deep blue-green and gold on clear",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.7,
+        "realism": 8.6,
+        "build": 9.0
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Bars cut through blue feather eyes."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-M01",
+      "theme": "R4",
+      "name": "M01 \u00b7 Rich crown, flush leaf",
+      "file": "R4/M01_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Mixed. Leaf: flush teak leaf with four thin brass inlay strips. Side-light glass: clear fluted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.7,
+        "realism": 8.6,
+        "build": 9.0
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Animals crowd the central figure."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-M06",
+      "theme": "R4",
+      "name": "M06 \u00b7 Murugan frame, Lakshmi door",
+      "file": "R4/M06_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Mixed. Leaf: upper panel with a brass Lakshmi plaque; lower plain panels. Side-light glass: clear fluted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.7,
+        "realism": 8.6,
+        "build": 9.0
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Bright crown emblem pulls eye from Lakshmi plaque."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-N01",
+      "theme": "R4",
+      "name": "N01 \u00b7 Elephant procession",
+      "file": "R4/N01_v1.png",
+      "passed": true,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "No deity, rich. Leaf: upper panel with two brass elephant heads facing each other; lower plain panels. Side-light glass: frosted glass with one clear horizontal stripe at each bar",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.5,
+        "realism": 8.6,
+        "build": 9.1
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "PASS",
+        "Visible flaw": "Brass elephant heads crowd the pull."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L04",
+      "theme": "R4",
+      "name": "L04 \u00b7 Ashta Lakshmi crown band",
+      "file": "R4/L04_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: plain smooth teak leaf with a raised moulded border and a 3 by 4 grid of small brass flower studs on the upper half. Side-light glass: sandblasted frosted glass with a clear-line kolam pattern",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.2,
+        "realism": 9.0,
+        "build": 9.6
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Rosettes stop halfway; lower leaf empty; crown niches too small to read."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S10",
+      "theme": "R4",
+      "name": "S10 \u00b7 Chettinad lite corner plates",
+      "file": "R4/S10_v2.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: framed panels with brass corner plates and small brass bosses. Side-light glass: clear glass with a fine brass mesh laminated inside",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.1,
+        "realism": 9.0,
+        "build": 9.5
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Corner plates cluster; trunk-like look."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-N07",
+      "theme": "R4",
+      "name": "N07 \u00b7 Hoysala lathe and star",
+      "file": "R4/N07_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "No deity, rich. Leaf: leaf with carved geometric eight-point star panels in a 2 by 3 grid. Side-light glass: frosted glass with a clear-etched star grid",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.2,
+        "realism": 8.9,
+        "build": 9.3
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Central stile + paired panels read as two narrow doors."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-M02",
+      "theme": "R4",
+      "name": "M02 \u00b7 Simple casing, rich leaf",
+      "file": "R4/M02_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Mixed. Leaf: fully carved leaf: Lakshmi with elephants in the upper panel, peacocks and lotus in the lower. Side-light glass: frosted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.8,
+        "realism": 8.8,
+        "build": 8.8
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Lakshmi's hands/ornaments lost in deep surround."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L99a",
+      "theme": "R4",
+      "name": "L99a \u00b7 Helper bonus: Lakshmi, elephants, kalasha, swan glass",
+      "file": "R4/L99a_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Helper bonus. Leaf: . Side-light glass:",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.3,
+        "realism": 8.7,
+        "build": 9.4
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Swans only in top panes; blank frosted glass below."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-N02",
+      "theme": "R4",
+      "name": "N02 \u00b7 Kamadhenu pastoral",
+      "file": "R4/N02_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "No deity, rich. Leaf: upper panel with a brass cow-and-calf plaque; lower moulded panels. Side-light glass: clear fluted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.4,
+        "realism": 8.8,
+        "build": 9.1
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Bright cow plaque and carved herd compete."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L03",
+      "theme": "R4",
+      "name": "L03 \u00b7 Lakshmi garden: peacocks and parrots",
+      "file": "R4/L03_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: one tall carved panel with a kalpavriksha tree of life, parrots in its branches, the trunk inlaid with a brass strip. Side-light glass: deep green back-painted glass with a gold peacock-feather line pattern",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 9.1,
+        "realism": 8.3,
+        "build": 8.8
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Saturated green glass flat, competes with carving."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-N04",
+      "theme": "R4",
+      "name": "N04 \u00b7 Kerala parrots and lotus pond",
+      "file": "R4/N04_v2.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "No deity, rich. Leaf: leaf with a brass nettipattam (elephant caparison) plaque at eye level and rows of brass studs. Side-light glass: amber textured cathedral glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.3,
+        "realism": 8.7,
+        "build": 9.2
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Mid-leaf stud row separates plaque from handle; amber glass orange."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-M05",
+      "theme": "R4",
+      "name": "M05 \u00b7 Two-tone teak",
+      "file": "R4/M05_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Mixed. Leaf: lighter natural honey teak leaf with brass inlay lines (two tones deliberately). Side-light glass: frosted glass with clear border",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.4,
+        "realism": 8.6,
+        "build": 9.2
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Shallow motif fades into honey leaf."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-G05",
+      "theme": "R4",
+      "name": "G05 \u00b7 clear glass back-painted from inside wit",
+      "file": "R4/G05_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Glass study. Leaf: (as PLUS_MU). Side-light glass: clear glass back-painted from inside with a gold-leaf peacock feather in each pane, rest of the pane deep green",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.2,
+        "realism": 8.6,
+        "build": 9.1
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Green+gold competes with door brass (privacy medium)."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-N05",
+      "theme": "R4",
+      "name": "N05 \u00b7 Yali and creeper Chettinad",
+      "file": "R4/N05_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "No deity, rich. Leaf: raised panels with brass corner plates and one brass lion-face knocker. Side-light glass: clear chinchilla-textured glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.2,
+        "realism": 8.7,
+        "build": 8.9
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Projecting crown and brackets heavy; cornice near beam."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-G03",
+      "theme": "R4",
+      "name": "G03 \u00b7 leaded stained glass in brass came",
+      "file": "R4/G03_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Glass study. Leaf: (as PLUS_MU). Side-light glass: leaded stained glass in brass came: lotus on a stem in muted amber, sage green and clear",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.3,
+        "realism": 8.6,
+        "build": 8.9
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Bars break the stained lotus (privacy high)."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-N03",
+      "theme": "R4",
+      "name": "N03 \u00b7 Tree of life and peacocks",
+      "file": "R4/N03_v2.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "No deity, rich. Leaf: smooth leaf with a flush brass-inlaid tree of life over the upper two-thirds. Side-light glass: ivory back-painted glass with a gold-leaf tree outline",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.7,
+        "realism": 8.3,
+        "build": 8.7
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Inward-sweeping birds give an arched silhouette."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-M03",
+      "theme": "R4",
+      "name": "M03 \u00b7 Brass-clad crown",
+      "file": "R4/M03_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Mixed. Leaf: leaf with a central brass sheet panel embossed with a lotus. Side-light glass: bronze-tinted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.6,
+        "realism": 8.3,
+        "build": 8.8
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Brass inset evenly dull; lotus relief flat."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L09",
+      "theme": "R4",
+      "name": "L09 \u00b7 Lakshmi with lamps and bells",
+      "file": "R4/L09_v2.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: top rail of the leaf carries a row of small brass bells; below, two tall moulded panels. Side-light glass: frosted glass with clear-etched lamp-flame motifs in a vertical line",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.2,
+        "realism": 8.6,
+        "build": 8.8
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Two bell rows crowd door head; swing clearance unclear."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S02",
+      "theme": "R4",
+      "name": "S02 \u00b7 Flush teak with brass lines",
+      "file": "R4/S02_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: flush teak with five thin horizontal brass inlay strips. Side-light glass: bronze-tinted fluted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.2,
+        "realism": 8.2,
+        "build": 9.1
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Wide left casing extends past the upper tread."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S06",
+      "theme": "R4",
+      "name": "S06 \u00b7 Kerala brass studs",
+      "file": "R4/S06_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: plain teak with neat rows of brass dome studs on the rails and stiles. Side-light glass: amber cathedral glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 7.7,
+        "realism": 8.4,
+        "build": 9.2
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Saturated amber glass dominates; stud sizes jump."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L08",
+      "theme": "R4",
+      "name": "L08 \u00b7 Brass Gaja Lakshmi frieze",
+      "file": "R4/L08_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: leaf with shallow diagonal lattice carving and a small brass stud at each crossing. Side-light glass: amber textured cathedral glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.1,
+        "realism": 8.2,
+        "build": 9.0
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Amber glass near-opaque, overpowers brass crown."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S07",
+      "theme": "R4",
+      "name": "S07 \u00b7 Tambour flutes and brass caps",
+      "file": "R4/S07_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: leaf with deep vertical flutes, each ending in a small brass cap at top and bottom. Side-light glass: clear fluted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 7.8,
+        "realism": 8.6,
+        "build": 8.9
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Brass caps nearly flush with granite; flutes look like battens."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S09",
+      "theme": "R4",
+      "name": "S09 \u00b7 Bell rail",
+      "file": "R4/S09_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: top rail with a row of small brass bells; two plain tall panels. Side-light glass: acid-frosted glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 8.0,
+        "realism": 8.6,
+        "build": 8.5
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Bell pull gives no rigid grip; bell rail crowds."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-D05",
+      "theme": "R4",
+      "name": "D05 \u00b7 Nandi and temple bells, rich",
+      "file": "R4/D05_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Deity-led. Leaf: plain teak leaf with a brass trident-free bilva-leaf border and a brass bell centrepiece at eye level. Side-light glass: smoked bronze glass with clear-etched bells",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 7.9,
+        "realism": 8.3,
+        "build": 8.7
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Bells everywhere incl. inside side-lights; central bell swing clearance."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-L12",
+      "theme": "R4",
+      "name": "L12 \u00b7 Grand Chettinad Gaja Lakshmi",
+      "file": "R4/L12_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Lakshmi-led. Leaf: 3 by 2 grid of antique (dark) hammered brass panels with sun-lotus bosses, a lion-face ring knocker centred. Side-light glass: clear glass with a sandblasted Chettinad tile pattern",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 7.9,
+        "realism": 8.3,
+        "build": 8.6
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Oversized knocker overlaps brass panels; bosses crowd lever."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
+    {
+      "id": "R4-S05",
+      "theme": "R4",
+      "name": "S05 \u00b7 Shallow kolam lattice grooves",
+      "file": "R4/S05_v1.png",
+      "passed": false,
+      "overall": null,
+      "recommended": false,
+      "badges": [],
+      "views": [],
+      "variants": [],
+      "spec": {
+        "description": "Simple. Leaf: shallow routed diagonal kolam-lattice grooves over the whole leaf, no brass except the pull. Side-light glass: reeded glass",
+        "materials": [],
+        "climate": ""
+      },
+      "scores": {
+        "wow": 7.8,
+        "realism": 8.1,
+        "build": 8.7
+      },
+      "review1": {
+        "Lead check": "logs/review_log.md (R4 sections)"
+      },
+      "review2": {
+        "Astra label": "NOT PASSED",
+        "Visible flaw": "Diagonal grooves kink lower left."
+      },
+      "original": "../outputs/R2_CLEAN-4_v3.png"
+    },
     {
       "id": "R3-A",
       "theme": "R3",
@@ -7103,6 +8707,41 @@ window.GALLERY = {
       "id": "V2_MD-09",
       "badge": "\ud83d\udd12 Best security",
       "reason": "Design potential: continuous lattice and plain mechanical lock zone in the close view; strength and hardware must be verified."
+    },
+    {
+      "id": "R4-D04",
+      "badge": "\ud83c\udfc6 Round 4 best looks",
+      "reason": "Astra 9.4/9.1/9.4: Venugopala with cows, one big carved feather on the door."
+    },
+    {
+      "id": "R4-L10",
+      "badge": "\ud83e\udeb7 Best Lakshmi",
+      "reason": "Astra 9.2/9.1/9.5: rich Gaja Lakshmi crown, calm brass-lined door."
+    },
+    {
+      "id": "R4-L07",
+      "badge": "\ud83e\udda2 Lakshmi runner-up",
+      "reason": "Astra 9.1/9.0/9.3: Lakshmi with swans, elegant."
+    },
+    {
+      "id": "R4-N08",
+      "badge": "\ud83c\udf38 Best no-deity",
+      "reason": "Astra 9.2/9.0/9.3: lotus throughout."
+    },
+    {
+      "id": "R4-M04",
+      "badge": "\ud83d\udd00 Best mixed",
+      "reason": "Astra 9.0/9.1/9.4: carved crown and kalasha bases, studded door."
+    },
+    {
+      "id": "R4-S03",
+      "badge": "\ud83c\udf3f Best simple",
+      "reason": "Astra 9.2/8.7/9.4: plain teak with a brass Om and thin brass border."
+    },
+    {
+      "id": "R4-G01",
+      "badge": "\ud83e\ude9f Best glass",
+      "reason": "Astra 8.9/9.1/9.6: clear fluted glass behind the bars."
     }
   ]
 };

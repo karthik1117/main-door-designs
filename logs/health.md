@@ -66,3 +66,7 @@
 - HC2: final wide contact sheet at research/screens/gallery-v1-final-contact.png. All twelve wide designs show distinct crowns, leaf treatments and combinations of stone, grills and lighting.
 - HC3 and HC5: final full-image blind check covered 29 base/wide/night/finished-wall views, 36 close/leaf/detail views and 26 studies. Single leaf confirmed where visible for selected entrance views. See the confidence report for all remaining fit, motif, hardware or image flags.
 - HC4: Chrome loaded the actual gallery page and decoded all image references, including archived bases, drawings and rejected attempts. See research/screens/gallery-final.png and outputs/CONFIDENCE.md.
+
+## R4 simple batch design-worker check — 2026-12-11
+S01–S10 rendered using built-in imagegen edits from R2_CLEAN-4_v3, never a failed child. Ten kept files in outputs/R4; S08 used three attempts, S10 two, others one. All kept images visually retain the close camera, two unlit step footprints and floor edge. No double doors, arched tops or side-light brass screens observed in kept versions. This is worker self-check evidence only; independent Astra labels and gallery publication remain with the coordinating thread. Bonus S99d is rendering. Quota check before each ID remained at least 89% left.
+Bonus S99d completed and saved unchanged; self-check acceptable, no camera/step drift visible. Batch final: 11 kept images, 14 total attempts; 3 rejected attempts preserved. No final Astra labels assigned by design worker.
