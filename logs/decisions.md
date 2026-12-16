@@ -70,3 +70,10 @@
 2026-12-11 R4 design worker: added authorized bonus S99d (prompts/R4/S99d.txt): a single broad recessed panel and plain stepped mouldings, reeded glass, short aged-brass D-pull. It removes medallions, studs and carving to offer a calmer buildable alternative in this highly patterned granite setting. Saved unchanged built-in imagegen output at outputs/R4/S99d_v1.png.
 - 11 Dec: R4 complete. 53 images (49 concepts + 4 helper bonuses L99a N99c S99d G99e); Astra blind: 30 PASS. Top: D04 9.4/9.1/9.4, L10, N08, M04, S03, S99d; glass G01/G99e/G02. Batches 1–2 helper runs dropped (websocket) after rendering; lead picked versions. Gallery: R4 theme first (53 cards, badges). Summary outputs/R4/ROUND4_SUMMARY.md. Quota: codex weekly used 11.0% (left 89%).
 - 11 Dec: owner said 'make it public'. Checked first: no GPS in images, commit email is GitHub noreply. Repo made public; GitHub Pages on main → https://karthik1117.github.io/main-door-designs/
+
+## CRITIQUE (17 Dec): owner asks for a multi-model critique of the best designs from every angle (dust, maintenance, moisture, summer…) to shortlist and mix on mobile.
+- Shortlist research/critique/CANDIDATES.md: 37 doors (R4 passed + L03, R3 passed, FIN C08, R1 MD-01/04/05/11) + 8 glass; numbered sheets. Shared brief research/critique/BRIEF.md.
+- Gemini panel via Antigravity Orchestrator (Neon) → 5 Gemini 4 Neon low critics: summer, moisture, dust, maintenance, tradition.
+- Codex critics (low): E security/daily use (sol), G build/cost (sol), H facade/timelessness (astra), I mix-and-match (sol), J regret test (astra).
+- Quota before: codex weekly used 1% (left 99%).
+- 17 Dec: critique merged (10 lenses). Recommendation: #7 L10 Lakshmi crown + framed leaf + plain jamb feet + lever + G2 glass; tracks devotional/showpiece/calm; avoid Chettinad PLUS, Murugan PLUS, L03, D02. Page research/critique/index.html (linked from home). Antigravity reported workers ran on gemini-flash-worker-agy.

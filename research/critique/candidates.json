@@ -1,0 +1,407 @@
+[
+ {
+  "id": "R4-L01",
+  "file": "outputs/R4/L01_v1.png",
+  "round": "R4",
+  "name": "Gaja Lakshmi grand procession",
+  "desc": "Gaja Lakshmi grand procession. Crown/casing: square head panel 450 mm tall: seated Lakshmi on a lotus at the centre, an elephant on each side pouring water from a pot, then a cow with calf, then a peacock at each end; jambs with parrot-and-creeper vines rising from carved kalasha bases; beaded edges. Leaf: upper large panel with a cast brass purna kalasha (pot, mango leaves and coconut) as the centrepiece; two plain raised panels below, each with one brass lotus boss. Handle: 700 mm cast brass pull with lotus-bud ends. Glass: acid-frosted white with a clear-etched lotus creeper line along the edges",
+  "astra": "8.8/8.7/9.1 PASS",
+  "no": 1
+ },
+ {
+  "id": "R4-L02",
+  "file": "outputs/R4/L02_v2.png",
+  "round": "R4",
+  "name": "Lakshmi and Kamadhenu",
+  "desc": "Lakshmi and Kamadhenu. Crown/casing: square head panel: Lakshmi seated centre, a Kamadhenu cow with suckling calf on each side, carved oil lamps (deepam) at the ends; jambs of stacked kalasha-and-lotus bands. Leaf: upper panel with a round brass sun-lotus medallion 350 mm; three plain moulded panels below. Handle: brass bar pull with cow-bell finial and brass keyhole. Glass: clear vertically fluted (reeded) glass with a light bronze tint",
+  "astra": "8.9/9.0/9.3 PASS",
+  "no": 2
+ },
+ {
+  "id": "R4-L03",
+  "file": "outputs/R4/L03_v1.png",
+  "round": "R4",
+  "name": "Lakshmi garden: peacocks and parrots",
+  "desc": "Lakshmi garden: peacocks and parrots. Crown/casing: square head panel: Lakshmi seated centre, a peacock facing her on each side, parrots in a scrolling vine; jambs with peacock-feather scrolls. Leaf: one tall carved panel with a kalpavriksha tree of life, parrots in its branches, the trunk inlaid with a brass strip. Handle: slim brass pull shaped like a feather stem. Glass: deep green back-painted glass with a gold peacock-feather line pattern",
+  "astra": "9.1/8.3/8.8 NOT PASSED",
+  "no": 3
+ },
+ {
+  "id": "R4-L05",
+  "file": "outputs/R4/L05_v2.png",
+  "round": "R4",
+  "name": "Brass Lakshmi on the door",
+  "desc": "Brass Lakshmi on the door. Crown/casing: square head panel with an elephant procession (five elephants with caparisons) and cows at the ends; jambs with beaded lotus bands. Leaf: upper square panel holding a hammered brass repousse plaque of seated Lakshmi in a square brass frame (above 1.2 m); lower half two plain raised panels. Handle: brass D-pull 450 mm with engraved lotus. Glass: light bronze tinted laminated glass with a fine woven brass mesh sealed inside",
+  "astra": "8.5/8.7/9.2 PASS",
+  "no": 4
+ },
+ {
+  "id": "R4-L06",
+  "file": "outputs/R4/L06_v2.png",
+  "round": "R4",
+  "name": "Lakshmi, Nandi and cows",
+  "desc": "Lakshmi, Nandi and cows. Crown/casing: square head panel: Lakshmi seated centre, cows walking towards her on both sides, a seated Nandi at each far end; jambs with rudraksha bead bands. Leaf: 2 by 3 grid of carved panels: lotus, kalasha, conch, chakra-free lotus, lamp, lotus (one motif per panel, calm). Handle: brass bar pull with Nandi-head finial. Glass: leaded stained glass in brass came: one tall lotus on a stem in muted amber, sage green and clear",
+  "astra": "8.6/8.7/9.1 PASS",
+  "no": 5
+ },
+ {
+  "id": "R4-L07",
+  "file": "outputs/R4/L07_v1.png",
+  "round": "R4",
+  "name": "Lakshmi and swans",
+  "desc": "Lakshmi and swans. Crown/casing: square head panel: Lakshmi on a lotus centre, pairs of hamsa swans facing her across a lotus pond; jambs with wave-and-lotus bands. Leaf: plain teak with an inlaid brass line border; at eye level a cast brass hamsa-pair centrepiece. Handle: brass pull formed by two swan necks. Glass: clear glass with an etched hamsa border, frosted lower third",
+  "astra": "9.1/9.0/9.3 PASS",
+  "no": 6
+ },
+ {
+  "id": "R4-L10",
+  "file": "outputs/R4/L10_v2.png",
+  "round": "R4",
+  "name": "Lakshmi crown, calm everything else",
+  "desc": "Lakshmi crown, calm everything else. Crown/casing: only the square head panel is carved: Gaja Lakshmi with peacocks; jambs smooth teak with a thin brass line. Leaf: smooth teak leaf with two fine horizontal brass inlay lines and a brass lotus escutcheon. Handle: long slim brass bar pull. Glass: clear vertically fluted glass",
+  "astra": "9.2/9.1/9.5 PASS",
+  "no": 7
+ },
+ {
+  "id": "R4-L11",
+  "file": "outputs/R4/L11_v1.png",
+  "round": "R4",
+  "name": "Lakshmi, cows and tulasi",
+  "desc": "Lakshmi, cows and tulasi. Crown/casing: square head panel: Lakshmi centre, cow and calf each side, carved tulasi planters (tulasi kota) at the ends; jambs with tulasi-leaf creeper. Leaf: upper panel with a carved cow and calf under a tree; lower plain panels. Handle: brass pull with tulasi-leaf ends. Glass: frosted glass with clear-etched tulasi leaves",
+  "astra": "8.9/8.9/9.1 PASS",
+  "no": 8
+ },
+ {
+  "id": "R4-D01",
+  "file": "outputs/R4/D01_v1.png",
+  "round": "R4",
+  "name": "Tirumala Shankha-Namam-Chakra",
+  "desc": "Tirumala Shankha-Namam-Chakra. Crown/casing: square head panel: the Shankha-Namam-Chakra in brass at the centre (left to right: discus, namam, conch; never mirrored), an elephant with garland on each side, lotus borders. Leaf: upper panel with a brass lotus medallion; lower two moulded panels. Handle: brass pull with lotus finials. Glass: frosted glass with clear-etched lotus creeper",
+  "astra": "9.0/9.0/9.3 PASS",
+  "no": 9
+ },
+ {
+  "id": "R4-D02",
+  "file": "outputs/R4/D02_v1.png",
+  "round": "R4",
+  "name": "Murugan vel and peacocks, glass",
+  "desc": "Murugan vel and peacocks, glass. Crown/casing: square head panel: dancing peacocks around a central front-facing peacock, rooster flags in small square niches at the ends; jambs with peacock-feather vines. Leaf: upper panel with two peacocks facing a tall brass vel; two tall carved feather panels below. Handle: 600 mm brass pull with lotus-bud ends. Glass: leaded stained glass in brass came: peacock-feather eyes in deep blue-green and gold on clear",
+  "astra": "8.7/8.6/9.0 PASS",
+  "no": 10
+ },
+ {
+  "id": "R4-D03",
+  "file": "outputs/R4/D03_v1.png",
+  "round": "R4",
+  "name": "Vinayaka above, Lakshmi on the door",
+  "desc": "Vinayaka above, Lakshmi on the door. Crown/casing: square head panel: a seated Vinayaka in the centre (above 2 m) with modaka and lotus, elephants walking towards him. Leaf: upper square panel with a brass Lakshmi plaque; lower plain raised panels. Handle: brass D-pull with lotus. Glass: frosted glass with clear-etched lotus vine",
+  "astra": "8.9/8.9/9.2 PASS",
+  "no": 11
+ },
+ {
+  "id": "R4-D04",
+  "file": "outputs/R4/D04_v1.png",
+  "round": "R4",
+  "name": "Venugopala and cows",
+  "desc": "Venugopala and cows. Crown/casing: square head panel: Krishna playing the flute at the centre, cows and calves turning towards him, peacock feathers in the vine; jambs with flute-and-feather bands. Leaf: upper panel with one large carved peacock feather with a brass eye; plain lower panels. Handle: brass pull shaped like a flute. Glass: clear fluted glass with a single etched peacock feather in each pane",
+  "astra": "9.4/9.1/9.4 PASS",
+  "no": 12
+ },
+ {
+  "id": "R4-D06",
+  "file": "outputs/R4/D06_v1.png",
+  "round": "R4",
+  "name": "Dasavatara band",
+  "desc": "Dasavatara band. Crown/casing: head band of ten small square niches with the ten avatars in low relief, lotus rosettes between; plain fluted jambs. Leaf: calm teak leaf with a raised moulded border and one brass lotus. Handle: brass mortise lever. Glass: frosted glass with a clear border line",
+  "astra": "8.6/9.2/9.6 PASS",
+  "no": 13
+ },
+ {
+  "id": "R4-N01",
+  "file": "outputs/R4/N01_v1.png",
+  "round": "R4",
+  "name": "Elephant procession",
+  "desc": "Elephant procession. Crown/casing: square head panel with seven elephants in caparisons walking in a line; carved elephants as jamb bases; beaded edges. Leaf: upper panel with two brass elephant heads facing each other; lower plain panels. Handle: brass pull with elephant-trunk curl. Glass: frosted glass with one clear horizontal stripe at each bar",
+  "astra": "8.5/8.6/9.1 PASS",
+  "no": 14
+ },
+ {
+  "id": "R4-N06",
+  "file": "outputs/R4/N06_v1.png",
+  "round": "R4",
+  "name": "Kalasha and mango-leaf thoranam",
+  "desc": "Kalasha and mango-leaf thoranam. Crown/casing: carved mango-leaf thoranam along the head panel with small brass bells, a purna kalasha at the centre; jambs with coconut-palm bands. Leaf: upper panel with a brass purna kalasha centrepiece; lower plain panels. Handle: brass pull with mango-leaf ends. Glass: frosted glass with clear-etched mango leaves",
+  "astra": "8.8/8.8/9.0 PASS",
+  "no": 15
+ },
+ {
+  "id": "R4-N08",
+  "file": "outputs/R4/N08_v1.png",
+  "round": "R4",
+  "name": "Lotus throughout",
+  "desc": "Lotus throughout. Crown/casing: head panel of lotus pond with buds and leaves; jambs with stacked lotus rosettes. Leaf: upper panel with a large cast brass lotus 400 mm; plain lower panels. Handle: brass pull with lotus bud. Glass: frosted glass with one clear-etched lotus on a long stem",
+  "astra": "9.2/9.0/9.3 PASS",
+  "no": 16
+ },
+ {
+  "id": "R4-N99c",
+  "file": "outputs/R4/N99c_v1.png",
+  "round": "R4",
+  "name": "Calm fan-crown casing, plain leaf, reeded glass",
+  "desc": "Calm fan-crown casing, plain leaf, reeded glass",
+  "astra": "8.9/9.3/9.6 PASS",
+  "no": 17
+ },
+ {
+  "id": "R4-M01",
+  "file": "outputs/R4/M01_v1.png",
+  "round": "R4",
+  "name": "Rich crown, flush leaf",
+  "desc": "Rich crown, flush leaf. Crown/casing: carved Gaja Lakshmi head panel with elephants, cows and peacocks; plain jambs with a brass line. Leaf: flush teak leaf with four thin brass inlay strips. Handle: long brass pull. Glass: clear fluted glass",
+  "astra": "8.7/8.6/9.0 PASS",
+  "no": 18
+ },
+ {
+  "id": "R4-M04",
+  "file": "outputs/R4/M04_v1.png",
+  "round": "R4",
+  "name": "Carved bases and crown, studded leaf",
+  "desc": "Carved bases and crown, studded leaf. Crown/casing: carved head panel with lotus and parrots; jambs plain with carved kalasha bases. Leaf: leaf with brass studs along a moulded border. Handle: brass ring knocker and lever. Glass: reeded glass",
+  "astra": "9.0/9.1/9.4 PASS",
+  "no": 19
+ },
+ {
+  "id": "R4-M06",
+  "file": "outputs/R4/M06_v1.png",
+  "round": "R4",
+  "name": "Murugan frame, Lakshmi door",
+  "desc": "Murugan frame, Lakshmi door. Crown/casing: square head panel with peacocks and rooster flags, a brass vel at the centre; peacock-feather jambs. Leaf: upper panel with a brass Lakshmi plaque; lower plain panels. Handle: brass lotus pull. Glass: clear fluted glass",
+  "astra": "8.7/8.6/9.0 PASS",
+  "no": 20
+ },
+ {
+  "id": "R4-S01",
+  "file": "outputs/R4/S01_v1.png",
+  "round": "R4",
+  "name": "Classic six-panel teak",
+  "desc": "Classic six-panel teak. Crown/casing: plain moulded teak casing with a thin carved bead line, square top. Leaf: classic six raised panels. Handle: brass knob and keyhole. Glass: clear fluted glass",
+  "astra": "8.8/8.9/9.6 PASS",
+  "no": 21
+ },
+ {
+  "id": "R4-S03",
+  "file": "outputs/R4/S03_v1.png",
+  "round": "R4",
+  "name": "Teak with small brass Om",
+  "desc": "Teak with small brass Om. Crown/casing: plain casing with a small dentil band at the head. Leaf: smooth teak with a brass Om symbol 150 mm at eye level and a thin brass border. Handle: brass bar pull. Glass: acid-frosted glass",
+  "astra": "9.2/8.7/9.4 PASS",
+  "no": 22
+ },
+ {
+  "id": "R4-S04",
+  "file": "outputs/R4/S04_v1.png",
+  "round": "R4",
+  "name": "Two-panel with brass kalasha",
+  "desc": "Two-panel with brass kalasha. Crown/casing: casing with a simple carved dentil band at the head. Leaf: two tall raised panels with a small brass kalasha between them at eye level. Handle: brass D-pull. Glass: frosted glass with a clear border",
+  "astra": "8.6/8.8/9.3 PASS",
+  "no": 23
+ },
+ {
+  "id": "R4-S08",
+  "file": "outputs/R4/S08_v3.png",
+  "round": "R4",
+  "name": "Single lotus medallion",
+  "desc": "Single lotus medallion. Crown/casing: plain casing with a beaded inner edge. Leaf: smooth teak with one carved lotus medallion 400 mm on the upper half and a brass bead border. Handle: brass lever. Glass: frosted glass with clear-etched lotus",
+  "astra": "8.7/8.6/9.2 PASS",
+  "no": 24
+ },
+ {
+  "id": "R4-S99d",
+  "file": "outputs/R4/S99d_v1.png",
+  "round": "R4",
+  "name": "Plain framed teak slab, slim brass pull",
+  "desc": "Plain framed teak slab, slim brass pull",
+  "astra": "9.0/9.3/9.7 PASS",
+  "no": 25
+ },
+ {
+  "id": "R3-A",
+  "file": "outputs/R3/PLUS_CH_v2.png",
+  "round": "R3",
+  "name": "\u2605 Chettinad PLUS (refined)",
+  "desc": "Six large hammered-brass panels (3\u00d72) with the yali knocker centred, fluted jambs, Lakshmi in a square halo panel.",
+  "astra": "8.8/8.7/9.1 PASS",
+  "no": 26
+ },
+ {
+  "id": "R3-B",
+  "file": "outputs/R3/PLUS_MU_v1.png",
+  "round": "R3",
+  "name": "\u2605 Murugan PLUS (refined)",
+  "desc": "Front-facing fan-tailed peacock in the head, vel only on the leaf, two tall feather panels, aligned feather screens, engraved lotus pull.",
+  "astra": "9.0/8.7/9.0 PASS",
+  "no": 27
+ },
+ {
+  "id": "R3-S5",
+  "file": "outputs/R3/S_S5_v2.png",
+  "round": "R3",
+  "name": "Simple \u00b7 Kolam brass inlay",
+  "desc": "Plain teak leaf with a flush brass kolam inlay, matching kolam side-light screens, thin brass head line.",
+  "astra": "9.1/8.9/9.2 PASS",
+  "no": 28
+ },
+ {
+  "id": "R3-S6",
+  "file": "outputs/R3/S_S6_v2.png",
+  "round": "R3",
+  "name": "Simple \u00b7 Nandi & bells",
+  "desc": "Nandi corbels, row of seven bells, one carved scroll band on a three-panel leaf, bell pull.",
+  "astra": "8.9/8.8/9.1 PASS",
+  "no": 29
+ },
+ {
+  "id": "R3-S4",
+  "file": "outputs/R3/S_S4_v3.png",
+  "round": "R3",
+  "name": "Simple \u00b7 Lotus columns",
+  "desc": "Lotus pilasters, V-grooved leaf with an off-centre brass stripe of lotus buds.",
+  "astra": "8.6/8.8/9.3 PASS",
+  "no": 30
+ },
+ {
+  "id": "R3-S2",
+  "file": "outputs/R3/S_S2_v2.png",
+  "round": "R3",
+  "name": "Simple \u00b7 Single Gaja Lakshmi panel",
+  "desc": "One deep Gaja Lakshmi panel above quiet fielded panels, lotus-petal head band, brass kick plate.",
+  "astra": "8.7/8.7/9.1 PASS",
+  "no": 31
+ },
+ {
+  "id": "R3-S8",
+  "file": "outputs/R3/S_S8_v3.png",
+  "round": "R3",
+  "name": "Simple \u00b7 Black & brass",
+  "desc": "Low yali-scroll frieze, black inner fillet echoing the wall bands, hammered brass panels, sun-ray screens.",
+  "astra": "8.5/8.6/9.0 PASS",
+  "no": 32
+ },
+ {
+  "id": "F3-C08-1",
+  "file": "outputs/approved/F_V1_C08.png",
+  "round": "FIN",
+  "name": "Annam Deepam \u00b7 Whole view (day)",
+  "desc": "Annam Deepam: a wide carved panel of two annapakshi swans facing a standing deepam over a lotus pond; brass edge strip; long brass pull; lantern on the upper-left electrical box; lotus-etched glass.",
+  "astra": "8/9/9 PASS",
+  "no": 33
+ },
+ {
+  "id": "MD-01",
+  "file": "outputs/approved/V1_MD-01.png",
+  "round": "SYS",
+  "name": "Gaja Lakshmi classic",
+  "desc": "Arched carved crown (a Thiruvaachi/prabhavali arch is a good variant): Gaja Lakshmi at the centre of the lintel (the lalata-bimbam position, never on the leaf) (Lakshmi on a lotus, an elephant on each side pouring water). Heavy carved pillars: lotus rosettes and creepers (like neighbour S3); elephan",
+  "astra": "passed (round 1 system) PASS",
+  "no": 34
+ },
+ {
+  "id": "MD-04",
+  "file": "outputs/approved/V1_MD-04.png",
+  "round": "SYS",
+  "name": "Peacock court (Murugan)",
+  "desc": "Scalloped crown with two peacocks facing a central vel (Murugan's spear) and a small rooster (seval) flag. Pillars with peacock feathers and creepers. Peacock-feather fan carved in the top panel, plain below",
+  "astra": "passed (round 1 system) PASS",
+  "no": 35
+ },
+ {
+  "id": "MD-05",
+  "file": "outputs/approved/V1_MD-05.png",
+  "round": "SYS",
+  "name": "Chettinad mansion",
+  "desc": "Heavy cornice crown with a row of carved lotus buds and a central brass lotus (no Gaja Lakshmi). Thick Burma-teak pillars with lotus capitals, brass caps. Brass studs (kumizh) grid, brass lotus boss, a big brass ring handle",
+  "astra": "passed (round 1 system) PASS",
+  "no": 36
+ },
+ {
+  "id": "MD-11",
+  "file": "outputs/approved/V1_MD-11.png",
+  "round": "SYS",
+  "name": "Annapakshi lotus pond",
+  "desc": "Low frieze: two swans (annapakshi) facing a lotus. Light carving: lotus stems and swans. A lotus-pond scene high up, plain below",
+  "astra": "passed (round 1 system) PASS",
+  "no": 37
+ },
+ {
+  "id": "R4-G01",
+  "file": "outputs/R4/G01_v1.png",
+  "round": "R4",
+  "name": "clear vertically fluted (reeded) glass",
+  "desc": "clear vertically fluted (reeded) glass",
+  "astra": "8.9/9.1/9.6 PASS; Blue reflection upper left (privacy medium).",
+  "no": "G1"
+ },
+ {
+  "id": "R4-G02",
+  "file": "outputs/R4/G02_v1.png",
+  "round": "R4",
+  "name": "acid-frosted white glass with a clear-et",
+  "desc": "acid-frosted white glass with a clear-etched lotus creeper",
+  "astra": "8.7/8.8/9.3 PASS; Bars hide fine florals (privacy high).",
+  "no": "G2"
+ },
+ {
+  "id": "R4-G04",
+  "file": "outputs/R4/G04_v1.png",
+  "round": "R4",
+  "name": "light bronze tinted laminated glass",
+  "desc": "light bronze tinted laminated glass",
+  "astra": "8.6/9.2/9.6 PASS; Interior silhouettes show (privacy low).",
+  "no": "G3"
+ },
+ {
+  "id": "R4-G06",
+  "file": "outputs/R4/G06_v1.png",
+  "round": "R4",
+  "name": "sandblasted frosted glass with a clear-l",
+  "desc": "sandblasted frosted glass with a clear-line kolam pattern",
+  "astra": "8.5/8.8/9.2 PASS; Loops + bars form a dense grid (privacy high).",
+  "no": "G4"
+ },
+ {
+  "id": "R4-G99e",
+  "file": "outputs/R4/G99e_v1.png",
+  "round": "R4",
+  "name": "Graduated sandblasted dot glass",
+  "desc": "Graduated sandblasted dot glass",
+  "astra": "8.8/9.0/9.5 PASS; Panes uneven left vs right (privacy medium).",
+  "no": "G5"
+ },
+ {
+  "id": "R4-G03",
+  "file": "outputs/R4/G03_v1.png",
+  "round": "R4",
+  "name": "leaded stained glass in brass came",
+  "desc": "leaded stained glass in brass came: lotus on a stem in muted amber, sage green and clear",
+  "astra": "8.3/8.6/8.9 NOT PASSED; Bars break the stained lotus (privacy high).",
+  "no": "G6"
+ },
+ {
+  "id": "R4-G05",
+  "file": "outputs/R4/G05_v1.png",
+  "round": "R4",
+  "name": "clear glass back-painted from inside wit",
+  "desc": "clear glass back-painted from inside with a gold-leaf peacock feather in each pane, rest of the pane deep green",
+  "astra": "8.2/8.6/9.1 NOT PASSED; Green+gold competes with door brass (privacy medium).",
+  "no": "G7"
+ },
+ {
+  "id": "R4-G07",
+  "file": "outputs/R4/G07_v1.png",
+  "round": "R4",
+  "name": "Ten-glass sample board",
+  "desc": "1 clear reeded, 2 frosted+etched lotus, 3 stained lotus in brass came, 4 bronze tint, 5 green back-painted gold feather, 6 frosted kolam, 7 amber cathedral, 8 clear+brass mesh, 9 frosted mango leaves, 10 smoked+etched bells",
+  "astra": "8.8/9.0/9.1 PASS",
+  "no": "G8"
+ }
+]

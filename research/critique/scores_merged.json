@@ -1,0 +1,1741 @@
+[
+ {
+  "no": 1,
+  "id": "R4-L01",
+  "name": "Gaja Lakshmi grand procession",
+  "file": "outputs/R4/L01_v1.png",
+  "looks": 8.8,
+  "lens": {
+   "Security/use": [
+    6.0,
+    "Long pull offers several grip heights, but the two low lotus bosses project into a child's path."
+   ],
+   "Build/cost": [
+    5.0,
+    "Very high \u00b7 10\u201314 wk \u00b7 120\u2013180 h. Hardest is keeping Lakshmi\u2019s face and the elephant trunks clear in a crowded head panel, with long parrot jambs and a bespoke cast pull adding work."
+   ],
+   "Facade/15 yrs": [
+    7.0,
+    "The procession spans the opening beautifully, but the kalasha, two bosses and tall finial pull divide attention below it."
+   ],
+   "Regret": [
+    5.0,
+    "Parrot jambs run into carved pots at mop height, and the lower lotus bosses interrupt every wipe."
+   ],
+   "Summer": [
+    7.0,
+    "Framed 3-panel teak leaf handles dry-heat movement well and frosted glass cuts glare, but the 700 mm cast brass pull on the sun-side right gets scorching and deep right-jamb vine carvings are hard to recoat for UV."
+   ],
+   "Moisture": [
+    4.0,
+    "Carved kalasha jamb bases sit directly on the mopped granite (rot/termite risk), deep undercut procession crown catches right-side rain, and brass kalasha/lotus bosses risk tannin bleed."
+   ],
+   "Dust": [
+    3.0,
+    "~24 min/wk. Deep undercut Gaja Lakshmi, elephants, cows, and peacocks in the 450 mm crown, parrot-and-creeper jambs with carved kalasha bases, beaded borders, and a projecting cast-brass purna kalasha on the leaf all trap red dry-season dust; acid-frosted etched glass behind bars is moderate to wipe."
+   ],
+   "Upkeep": [
+    5.0,
+    "Deeply carved procession crown and parrot-vine jambs slow PU re-polishing; removable cast brass kalasha and two lotus bosses are easy to unbolt, but custom etched lotus-creeper frosted glass needs stencil re-matching if cracked."
+   ],
+   "Tradition": [
+    10.0,
+    "Gold-standard Telugu/Tamil entrance: Gaja Lakshmi in the *lalata-bimbam* crown (>2 m) with elephants, cows/calves, and peacocks, plus a brass *purna kalasha* on the upper leaf and carved kalasha jamb bases."
+   ]
+  },
+  "practical": 5.78,
+  "overall": 7.29
+ },
+ {
+  "no": 2,
+  "id": "R4-L02",
+  "name": "Lakshmi and Kamadhenu",
+  "file": "outputs/R4/L02_v2.png",
+  "looks": 8.9,
+  "lens": {
+   "Security/use": [
+    6.0,
+    "Cow-bell finial crowds the keyhole and could rattle if hung loose."
+   ],
+   "Build/cost": [
+    6.0,
+    "High \u00b7 8\u201311 wk \u00b7 80\u2013130 h. Hardest is making the two suckling calves read clearly beside Lakshmi. The 350 mm sun-face casting needs a good master and a secure mount."
+   ],
+   "Facade/15 yrs": [
+    8.0,
+    "The bronze reeds sit close to the teak in tone, leaving the round sun clear against a rectangular panel."
+   ],
+   "Regret": [
+    6.0,
+    "The sun medallion reads from the steps, but every stacked pot on the right jamb has a shoulder that collects grit."
+   ],
+   "Summer": [
+    6.0,
+    "Multi-panel framed leaf resists warping and bronze-tinted reeded glass tempers glare, but the 350 mm brass sun-lotus medallion and right-side brass bar pull with cow-bell finial absorb afternoon heat."
+   ],
+   "Moisture": [
+    5.0,
+    "Stacked kalasha-and-lotus jamb carvings run all the way to the wet floor, and the deep crown holds dampness; mitigated by monolithic reeded glass and plain lower leaf panels."
+   ],
+   "Dust": [
+    4.0,
+    "~20 min/wk. High-relief Lakshmi/Kamadhenu/deepam crown, stacked kalasha-and-lotus jambs, ornate 350 mm brass sun-lotus medallion, cow-bell pull finial, and vertically fluted glass behind horizontal bars (vertical grooves trap windblown grit behind every bar)."
+   ],
+   "Upkeep": [
+    7.0,
+    "Stock bronze-tinted clear reeded glass is easy to replace locally and lower three moulded panels sand cleanly; stacked kalasha jambs add moderate re-polish time and the cow-bell handle finial is a minor loose/tarnish point."
+   ],
+   "Tradition": [
+    9.0,
+    "Deeply auspicious Lakshmi + Kamadhenu cow-with-calf + *deepam* lamps high in the crown, stacked kalasha jambs, and a calm brass sun-lotus medallion on the upper leaf."
+   ]
+  },
+  "practical": 6.33,
+  "overall": 7.62
+ },
+ {
+  "no": 3,
+  "id": "R4-L03",
+  "name": "Lakshmi garden: peacocks and parrots",
+  "file": "outputs/R4/L03_v1.png",
+  "looks": 9.1,
+  "lens": {
+   "Security/use": [
+    5.0,
+    "Full-height tree carving restricts flat viewer placement, and the dark glass blocks a useful outward view."
+   ],
+   "Build/cost": [
+    3.0,
+    "Very high \u00b7 12\u201317 wk \u00b7 170\u2013250 h. Hardest is carving fine branches and parrots across a full-height leaf while keeping enough timber behind the relief. Deep green and gold glazing adds a specialist finish."
+   ],
+   "Facade/15 yrs": [
+    5.0,
+    "The branching tree makes a fine silhouette, but green feather panes crowd its edges against the speckled stone."
+   ],
+   "Regret": [
+    2.0,
+    "Dust will outline every twig of the full-height tree, while deep green feather glass ties any future refinishing to one palette."
+   ],
+   "Summer": [
+    3.0,
+    "Deep green back-painted glass on the sun-struck right pane risks thermal-stress cracking and paint blistering; the tall single carved panel with a flush brass trunk inlay will gap/check in 45 \u00b0C dry wind."
+   ],
+   "Moisture": [
+    3.0,
+    "Full-height carved peacock-feather jambs and deep full-height tree-of-life leaf carving trap splash and humidity; back-painted green/gold glass risks moisture peeling at edges."
+   ],
+   "Dust": [
+    2.0,
+    "~30 min/wk. Full-height carved kalpavriksha tree-of-life leaf with parrots creates hundreds of small dust-catching pockets at eye and waist height, paired with a deep peacock/parrot crown, scrolling feather jambs, and dark green back-painted glass that shows every dust speck behind the bars."
+   ],
+   "Upkeep": [
+    2.0,
+    "Full-height deeply carved kalpavriksha leaf with a flush brass trunk inlay is a sanding/re-polish nightmare; deep-green back-painted gold-leaf glass risks paint peeling in 45 \u00b0C heat/humidity and is nearly impossible to match locally."
+   ],
+   "Tradition": [
+    7.0,
+    "Respectful Lakshmi-and-peacock crown and a lovely *kalpavriksha* tree-of-life leaf, though the deep-green back-painted glass feels more boutique-hotel than traditional Tirupati home."
+   ]
+  },
+  "practical": 3.56,
+  "overall": 6.33
+ },
+ {
+  "no": 4,
+  "id": "R4-L05",
+  "name": "Brass Lakshmi on the door",
+  "file": "outputs/R4/L05_v2.png",
+  "looks": 8.5,
+  "lens": {
+   "Security/use": [
+    8.0,
+    "Engraved D-pull gives a wrapped grip, and the laminated side-light retains fragments after impact."
+   ],
+   "Build/cost": [
+    5.0,
+    "Very high \u00b7 9\u201313 wk \u00b7 70\u2013110 h. Hardest is chasing a convincing Lakshmi face in repouss\u00e9. Flat mounting the plaque and sourcing a bubble-free brass-mesh laminate add separate risks."
+   ],
+   "Facade/15 yrs": [
+    7.0,
+    "The low elephant frieze suits the wall bands, though the bright square plaque makes the upper half feel heavy."
+   ],
+   "Regret": [
+    6.0,
+    "Lower panels are accessible, but a replacement mesh laminate must match the surviving pane in both weave and bronze tint."
+   ],
+   "Summer": [
+    5.0,
+    "Lower framed panels and bronze-tinted laminated glass help with heat, but the large hammered brass repouss\u00e9 Lakshmi plaque in a brass frame plus 450 mm right-side D-pull turn hot in slanting sun."
+   ],
+   "Moisture": [
+    4.0,
+    "Laminated glass with woven brass mesh risks edge delamination and internal mesh corrosion in wind-driven rain; beaded jambs reach the floor and hammered brass plaque creates a wide bleed seam."
+   ],
+   "Dust": [
+    4.0,
+    "~19 min/wk. Carved five-elephant procession crown, beaded lotus jambs, and a hammered-brass repouss\u00e9 Lakshmi plaque in a raised square frame (hammered dimples and frame ledges hold fine dust); laminated mesh glass is smooth on the exterior, which helps slightly."
+   ],
+   "Upkeep": [
+    5.0,
+    "Large hammered brass Lakshmi repousse plaque in a brass frame adds leaf weight and uneven tarnish/re-lacquer work, and bronze laminated brass-mesh glass is expensive and hard to source locally if chipped; lower plain panels help."
+   ],
+   "Tradition": [
+    7.0,
+    "Elephant procession crown is grand, and the hammered brass Lakshmi plaque sits respectfully above 1.2 m, but placing a deity on the moving door leaf is less traditional than keeping her fixed in the lintel."
+   ]
+  },
+  "practical": 5.67,
+  "overall": 7.08
+ },
+ {
+  "no": 5,
+  "id": "R4-L06",
+  "name": "Lakshmi, Nandi and cows",
+  "file": "outputs/R4/L06_v2.png",
+  "looks": 8.6,
+  "lens": {
+   "Security/use": [
+    5.0,
+    "Nandi-head finial can catch sleeves, and the stained lotus needs a separate protective glazing assembly."
+   ],
+   "Build/cost": [
+    4.0,
+    "Very high \u00b7 10\u201315 wk \u00b7 120\u2013180 h. Hardest is matching both came-glazed lotus stems behind the bars. Six carved panels and the Lakshmi and Nandi crown run up bench time."
+   ],
+   "Facade/15 yrs": [
+    6.0,
+    "Six individually framed carvings meet two tall stained lotuses, giving the eye eight compartments to visit."
+   ],
+   "Regret": [
+    5.0,
+    "Six relief panels put carving down in the splash zone, and the bars cut across the stained lotus the family paid for."
+   ],
+   "Summer": [
+    5.0,
+    "Calm 2\u00d73 framed teak panels handle seasonal shrinkage well, but leaded stained glass in brass came on the sun-side right suffers from differential thermal expansion, putty drying, and heat gain."
+   ],
+   "Moisture": [
+    3.0,
+    "Leaded brass-came stained glass in the exposed right side-light is highly prone to came-joint leaks and verdigris; rudraksha-beaded jambs hit the floor and 2\u00d73 carved panels add water ledges."
+   ],
+   "Dust": [
+    3.0,
+    "~26 min/wk. Deep Lakshmi/cows/Nandi crown, rudraksha-bead jambs (hundreds of tiny bead crevices), 2\u00d73 carved-motif leaf grid (six recessed ledges plus carved reliefs), Nandi-head pull, and leaded stained glass with raised brass came lines that snag cloths behind the bars."
+   ],
+   "Upkeep": [
+    3.0,
+    "Leaded stained glass in brass came rattles, tarnishes, and cannot be matched locally in Tirupati if a pane cracks; 2\u00d73 carved leaf panels and rudraksha-bead jambs multiply hand-sanding labor every PU cycle."
+   ],
+   "Tradition": [
+    8.0,
+    "Warm, inclusive devotional crown (Lakshmi, cows, Nandi) with rudraksha jambs; the 2\u00d73 sacred-symbol grid on the leaf is calm, though the bottom-row *deepam* and lotus sit fairly low near knee/shin height."
+   ]
+  },
+  "practical": 4.67,
+  "overall": 6.63
+ },
+ {
+  "no": 6,
+  "id": "R4-L07",
+  "name": "Lakshmi and swans",
+  "file": "outputs/R4/L07_v1.png",
+  "looks": 9.1,
+  "lens": {
+   "Security/use": [
+    6.0,
+    "Swan-neck pull has an uneven grip, and the clear upper panes expose the lit interior."
+   ],
+   "Build/cost": [
+    6.0,
+    "High \u00b7 8\u201311 wk \u00b7 75\u2013115 h. Hardest is matching the two cast swan necks at a comfortable grip depth. A flat leaf simplifies joinery, but Lakshmi\u2019s face still needs a specialist hand."
+   ],
+   "Facade/15 yrs": [
+    8.0,
+    "The swan pair reads clearly across open teak, though the etched birds and lower frosting give the panes separate horizons."
+   ],
+   "Regret": [
+    6.0,
+    "The broad leaf wipes easily, but frosting only the bottom third leaves a clear view at standing eye level."
+   ],
+   "Summer": [
+    4.0,
+    "Wide plain teak leaf with a flush inlaid brass line border risks checking and brass-strip buckling in dry wind; clear upper glass admits glare and the sun-side swan-neck brass pull heats up."
+   ],
+   "Moisture": [
+    5.0,
+    "Wave-and-lotus jamb carvings extend into the mopping splash zone and thin brass leaf inlay can trap moisture; monolithic etched glass and smooth lower leaf help."
+   ],
+   "Dust": [
+    5.0,
+    "~15 min/wk. Smooth teak leaf with flush brass inlay border wipes easily, and the cast hamsa centrepiece and swan-neck pull are compact; however, the deep Lakshmi/swans crown, wave-and-lotus jambs, and etched clear/frosted glass behind bars still need regular brushing."
+   ],
+   "Upkeep": [
+    6.0,
+    "Flush brass line border on the leaf complicates orbital sanding and risks lifting across monsoon/summer humidity swings; removable brass hamsa pair is manageable, but custom etched-hamsa + lower-frosted glass needs bespoke replacement."
+   ],
+   "Tradition": [
+    8.0,
+    "Graceful Lakshmi-and-*hamsa* swan crown with lotus pond jambs and a restrained brass *hamsa* pair at eye level; serene and dignified, slightly understated for elders expecting richer *mangala* cues."
+   ]
+  },
+  "practical": 6.0,
+  "overall": 7.55
+ },
+ {
+  "no": 7,
+  "id": "R4-L10",
+  "name": "Lakshmi crown, calm everything else",
+  "file": "outputs/R4/L10_v2.png",
+  "looks": 9.2,
+  "lens": {
+   "Security/use": [
+    8.0,
+    "Smooth lock zone and plain casing suit electronics, though clear reeding still shows night silhouettes."
+   ],
+   "Build/cost": [
+    8.0,
+    "Medium \u00b7 6\u20139 wk \u00b7 45\u201380 h. Hardest is Lakshmi\u2019s face between the elephants. Smooth jambs, two straight inlays and reeded panes keep the remaining work predictable."
+   ],
+   "Facade/15 yrs": [
+    9.5,
+    "The rich crown marks the entrance from afar while the broad teak below gives the granite pattern room."
+   ],
+   "Regret": [
+    8.0,
+    "Gaja Lakshmi gives the entrance identity while smooth jambs spare the family from brushing wet grit out of carved feet."
+   ],
+   "Summer": [
+    4.0,
+    "Smooth flush teak leaf with two horizontal brass inlay strips and a brass jamb line is prone to wood-vs-brass movement gaps; long slim right-side brass bar pull gets hot and clear fluted glass lets in glare."
+   ],
+   "Moisture": [
+    8.0,
+    "Smooth teak jambs with no floor-level carving, flush leaf, and monolithic reeded glass shed water cleanly; only the high carved crown and two thin brass inlay lines need sealing."
+   ],
+   "Dust": [
+    7.0,
+    "~10 min/wk. Calm smooth teak leaf with flush horizontal brass inlay lines, smooth jambs, and a slim bar pull wipe down in under 2 minutes; only the carved Gaja Lakshmi/peacock crown (needs a long-handled brush) and vertically fluted glass behind bars add effort."
+   ],
+   "Upkeep": [
+    7.0,
+    "Calm leaf and smooth jambs cut PU re-polish cost dramatically and stock clear reeded glass is trivial to replace; only the two flush horizontal brass inlay strips on the leaf and thin jamb strips require careful masking and can lift over time."
+   ],
+   "Tradition": [
+    8.0,
+    "Keeps Gaja Lakshmi respectfully high in the *lalata-bimbam* crown while leaving the leaf and jambs calm and modern; appeals to younger family members while still satisfying elders at the threshold."
+   ]
+  },
+  "practical": 7.5,
+  "overall": 8.35
+ },
+ {
+  "no": 8,
+  "id": "R4-L11",
+  "name": "Lakshmi, cows and tulasi",
+  "file": "outputs/R4/L11_v1.png",
+  "looks": 8.9,
+  "lens": {
+   "Security/use": [
+    7.0,
+    "Frosted tulasi panes aid privacy, but the pull's leaf tips need rounding."
+   ],
+   "Build/cost": [
+    5.0,
+    "High \u00b7 9\u201313 wk \u00b7 110\u2013170 h. Hardest is carving the cow and calf under the tree cleanly at eye level while the crown repeats similar animal anatomy around Lakshmi."
+   ],
+   "Facade/15 yrs": [
+    7.0,
+    "The cow-and-calf panel holds together from the road, but the etched stems make both panes equally prominent."
+   ],
+   "Regret": [
+    7.0,
+    "The cow and calf read clearly above plain lower panels, though the tree canopy and tulasi jambs still need a brush."
+   ],
+   "Summer": [
+    8.0,
+    "Framed multi-panel teak leaf with plain lower panels resists splitting, frosted glass with etched tulasi diffuses afternoon sun well, and brass is limited to a modest right-side pull."
+   ],
+   "Moisture": [
+    5.0,
+    "Tulasi-creeper jamb carvings touch the mopped threshold and deep upper tree/cow relief holds dampness; monolithic frosted glass and plain lower panels limit lower-leaf rot."
+   ],
+   "Dust": [
+    3.0,
+    "~22 min/wk. Deep Lakshmi/cow/tulasi-kota crown, tulasi-leaf creeper jambs, carved cow-and-calf tree panel on the leaf, and etched frosted glass behind bars create many fine crevices that catch windblown dust from the open right edge."
+   ],
+   "Upkeep": [
+    6.0,
+    "Upper carved cow-and-calf panel and tulasi-creeper jambs add moderate hand-sanding effort; minimal brass keeps metal polishing low, though custom clear-etched tulasi frosted glass requires local stencil matching on breakage."
+   ],
+   "Tradition": [
+    9.0,
+    "Exceptionally rooted in Telugu/Tamil household devotion: Lakshmi, Kamadhenu, and *tulasi kota* planters high in the crown, with a carved cow-and-calf panel above waist height."
+   ]
+  },
+  "practical": 6.33,
+  "overall": 7.62
+ },
+ {
+  "no": 9,
+  "id": "R4-D01",
+  "name": "Tirumala Shankha-Namam-Chakra",
+  "file": "outputs/R4/D01_v1.png",
+  "looks": 9.0,
+  "lens": {
+   "Security/use": [
+    7.0,
+    "Straight grip and frosted lotus panes work well, though the moulded panel limits keypad placement."
+   ],
+   "Build/cost": [
+    7.0,
+    "High \u00b7 7\u201310 wk \u00b7 55\u201390 h. Hardest is aligning the three brass emblems on the crown with the correct street-facing orientation. Elephant garlands and etched creepers require separate templates."
+   ],
+   "Facade/15 yrs": [
+    8.0,
+    "Three spaced crown symbols remain distinct against the stripe, with a smaller lotus anchoring the leaf below."
+   ],
+   "Regret": [
+    8.0,
+    "The three large crown emblems remain legible from the steps, but a reversed foundry layout would spoil the focal point."
+   ],
+   "Summer": [
+    8.0,
+    "Framed 3-panel leaf and frosted lotus-etched glass perform well in summer heat and glare; brass is kept moderate (small crown emblem, upper lotus medallion, right-side pull)."
+   ],
+   "Moisture": [
+    6.0,
+    "Brass Shankha\u2013Namam\u2013Chakra in the crown risks verdigris streaks down the lintel if wind-driven rain reaches it, and beaded/carved jambs meet the floor; monolithic frosted glass and plain lower panels perform well."
+   ],
+   "Dust": [
+    5.0,
+    "~16 min/wk. Carved elephant crown with raised brass Shankha\u2013Namam\u2013Chakra and lotus-carved jambs require brush dusting, while the lower moulded panels and single brass lotus medallion are moderate; frosted etched glass behind bars is average."
+   ],
+   "Upkeep": [
+    7.0,
+    "Clean moulded lower panels and a single removable brass lotus medallion make leaf re-polishing straightforward; brass Shankha-Namam-Chakra in the head is high/protected, while custom etched lotus-creeper glass adds minor replacement friction."
+   ],
+   "Tradition": [
+    10.0,
+    "Unbeatable for a Tirupati-region home: brass Tirumala *Shankha\u2013Namam\u2013Chakra* high in the crown in exact left-to-right order (discus, *namam*, conch \u2014 never mirrored), flanked by elephants, with a calm brass lotus leaf."
+   ]
+  },
+  "practical": 7.33,
+  "overall": 8.16
+ },
+ {
+  "no": 10,
+  "id": "R4-D02",
+  "name": "Murugan vel and peacocks, glass",
+  "file": "outputs/R4/D02_v1.png",
+  "looks": 8.7,
+  "lens": {
+   "Security/use": [
+    5.0,
+    "Tall brass vel occupies the viewer zone, and the leaded peacock glass needs protective glazing."
+   ],
+   "Build/cost": [
+    3.0,
+    "Very high \u00b7 12\u201316 wk \u00b7 150\u2013220 h. Hardest is carrying the peacock-feather rhythm across deep wood relief and paired blue-green came panes behind horizontal bars."
+   ],
+   "Facade/15 yrs": [
+    4.5,
+    "Blue feather eyes draw the gaze sideways from the central vel and the densely carved peacock panel."
+   ],
+   "Regret": [
+    3.0,
+    "Repeating the feather eye in bright glass and both lower panels makes the whole entrance depend on one motif and two makers matching it."
+   ],
+   "Summer": [
+    4.0,
+    "Leaded stained glass in brass came on the sun-struck right pane is vulnerable to thermal stress and glare; deeply carved feather panels/jambs plus 600 mm right-side brass pull and tall brass vel add UV/heat burden."
+   ],
+   "Moisture": [
+    2.0,
+    "Triple hazard: leaded brass-came stained glass in the rain-exposed right side-light, deeply carved peacock-feather jambs touching the wet floor, and deep lower feather carvings + undercut crown."
+   ],
+   "Dust": [
+    2.0,
+    "~32 min/wk. Deep undercut dancing peacocks and rooster-flag niches in the crown, peacock-feather vine jambs, heavily carved peacock/vel upper panel and carved feather lower panels, plus leaded stained glass in brass came behind horizontal bars make this a severe dust trap."
+   ],
+   "Upkeep": [
+    3.0,
+    "Heavy peacock-and-feather carving across crown, jambs, and all three leaf panels makes PU stripping/re-polishing very costly; leaded brass-came stained peacock glass is fragile, weather-prone on the right edge, and unmatchable locally."
+   ],
+   "Tradition": [
+    8.0,
+    "Authentic Tamil Murugan iconography (peacocks, *seval* rooster flags in the crown, brass *vel* on the upper leaf); devotional and proud, though the blue-green stained glass feels slightly busy behind bars."
+   ]
+  },
+  "practical": 3.83,
+  "overall": 6.26
+ },
+ {
+  "no": 11,
+  "id": "R4-D03",
+  "name": "Vinayaka above, Lakshmi on the door",
+  "file": "outputs/R4/D03_v1.png",
+  "looks": 8.9,
+  "lens": {
+   "Security/use": [
+    7.0,
+    "D-pull gives a wrapped grip, but the Lakshmi plaque forces the viewer onto a clear patch beside or above it."
+   ],
+   "Build/cost": [
+    5.0,
+    "High \u00b7 8\u201312 wk \u00b7 70\u2013120 h. Hardest is getting Vinayaka\u2019s expression and trunk in wood and Lakshmi\u2019s facial detail in brass from separate makers."
+   ],
+   "Facade/15 yrs": [
+    7.0,
+    "Plain lower panels ground the leaf while the brass plaque and tall elephant crown compete above."
+   ],
+   "Regret": [
+    6.0,
+    "Plain lower panels take daily wear well, but every visit brings the brass Lakshmi face close enough to see a poor casting."
+   ],
+   "Summer": [
+    6.0,
+    "Frosted glass diffuses sun and lower raised panels move safely, but the large upper brass Lakshmi plaque and sun-side brass D-pull retain heat, and deep crown carvings trap dry dust/UV wear."
+   ],
+   "Moisture": [
+    5.0,
+    "Deeply carved jambs and heavy Vinayaka crown trap moisture, and the large brass Lakshmi plaque creates a wide metal-to-teak seam; monolithic frosted glass and plain lower panels help."
+   ],
+   "Dust": [
+    4.0,
+    "~20 min/wk. Deep seated Vinayaka and elephant crown, carved jambs, raised brass Lakshmi plaque with detailed crevices, and three recessed moulded leaf panels collect dust; frosted etched glass behind bars adds steady wiping effort."
+   ],
+   "Upkeep": [
+    6.0,
+    "Removable brass Lakshmi plaque on the upper panel is heavier and needs periodic re-lacquering, but plain lower panels and standard D-pull keep leaf upkeep reasonable; custom etched lotus-vine frosted glass needs stencil matching."
+   ],
+   "Tradition": [
+    8.0,
+    "Vinayaka seated in the *lalata-bimbam* crown (>2 m) with elephants is classic *vastu*, and the brass Lakshmi plaque is high (>1.2 m), though having two separate deities on both lintel and moving leaf feels slightly redundant."
+   ]
+  },
+  "practical": 6.0,
+  "overall": 7.45
+ },
+ {
+  "no": 12,
+  "id": "R4-D04",
+  "name": "Venugopala and cows",
+  "file": "outputs/R4/D04_v1.png",
+  "looks": 9.4,
+  "lens": {
+   "Security/use": [
+    7.0,
+    "Flute pull offers a straight grip, though raised trim and the feather carving narrow the mounting area."
+   ],
+   "Build/cost": [
+    5.0,
+    "High \u00b7 9\u201313 wk \u00b7 90\u2013145 h. Hardest is Krishna\u2019s face and the flute\u2019s placement against the hands and lips. Etching a clean feather on fluted glazing also warrants a sample."
+   ],
+   "Facade/15 yrs": [
+    8.5,
+    "One sweeping feather gives the rectangular opening movement, with a small brass eye that should catch the porch light."
+   ],
+   "Regret": [
+    7.0,
+    "A single feather stays legible even as the brass eye dulls, though frosting confined to a feather leaves the reeded panes only partly private."
+   ],
+   "Summer": [
+    7.0,
+    "Multi-panel leaf with minimal brass (small feather eye and flute-shaped right-side pull) limits hot metal, though clear fluted glass admits afternoon solar heat and glare."
+   ],
+   "Moisture": [
+    5.0,
+    "Flute-and-feather jamb carvings run down to the mopping zone and the deep peacock-feather leaf carving holds dampness; monolithic fluted glass and plain lower panels are positives."
+   ],
+   "Dust": [
+    4.0,
+    "~21 min/wk. Dense Krishna/cows/peacock-feather crown, flute-and-feather jambs, deeply carved peacock feather on the upper leaf, and vertically fluted glass with etching behind horizontal bars trap dust in both wood and glass grooves."
+   ],
+   "Upkeep": [
+    6.0,
+    "Large carved peacock feather with a flush/set brass eye on the leaf complicates re-polishing around the metal transition; deep Krishna/cow crown and flute jambs add sanding time, and custom-etched reeded glass is harder to match than plain reeded."
+   ],
+   "Tradition": [
+    9.0,
+    "Warm, joyful *Venugopala* (Krishna with flute) and cows high in the crown, paired with a single carved peacock feather and flute handle; deeply beloved by Telugu and Tamil elders without feeling heavy."
+   ]
+  },
+  "practical": 6.5,
+  "overall": 7.95
+ },
+ {
+  "no": 13,
+  "id": "R4-D06",
+  "name": "Dasavatara band",
+  "file": "outputs/R4/D06_v1.png",
+  "looks": 8.6,
+  "lens": {
+   "Security/use": [
+    9.0,
+    "Mortise lever allows palm operation, and the quiet leaf leaves room for a viewer above the lotus."
+   ],
+   "Build/cost": [
+    5.0,
+    "High \u00b7 8\u201312 wk \u00b7 80\u2013135 h. Hardest is making ten distinct avatars recognizable at the render\u2019s small niche scale. The mortise lever and frosted pane are straightforward."
+   ],
+   "Facade/15 yrs": [
+    10.0,
+    "The shallow niche band meets the granite stripes at their own scale and leaves one uninterrupted field of teak."
+   ],
+   "Regret": [
+    8.0,
+    "The lever and plain frosted panes suit daily use, but ten tiny avatars overhead could become indistinguishable after carving and finishing."
+   ],
+   "Summer": [
+    8.0,
+    "Frosted glass cuts glare, plain fluted jambs are easy to sand and recoat against UV, and the compact brass mortise lever minimizes hot-metal contact; only minor risk is the wide single framed centre panel."
+   ],
+   "Moisture": [
+    7.0,
+    "Plain fluted jambs are far easier to seal and wipe dry than carved bases, low-relief Dasavatara niches hold little water, and monolithic frosted glass + calm leaf minimize traps."
+   ],
+   "Dust": [
+    7.0,
+    "~11 min/wk. Calm teak leaf with a single brass lotus, simple mortise lever, and frosted glass with minimal clear border are quick to wipe; the ten small Dasavatara niches in the head band and fluted jambs are the main dust ledges."
+   ],
+   "Upkeep": [
+    8.0,
+    "Calm teak leaf with raised moulded border, plain fluted jambs, single removable brass lotus, and standard mortise lever make PU re-polishing fast and cheap; low-relief Dasavatara niches and simple clear-border frosted glass age well."
+   ],
+   "Tradition": [
+    7.0,
+    "Respectful *Dasavatara* band high in the lintel above a calm lotus leaf, but the ten small niches read as faint low-relief squares from the steps, losing some visual *mangala* presence."
+   ]
+  },
+  "practical": 7.67,
+  "overall": 8.13
+ },
+ {
+  "no": 14,
+  "id": "R4-N01",
+  "name": "Elephant procession",
+  "file": "outputs/R4/N01_v1.png",
+  "looks": 8.5,
+  "lens": {
+   "Security/use": [
+    5.0,
+    "Elephant-trunk curl can catch a bag strap, and the heads add two projecting contact points."
+   ],
+   "Build/cost": [
+    6.0,
+    "High \u00b7 8\u201311 wk \u00b7 80\u2013125 h. Hardest is keeping the seven caparisoned elephants consistent while leaving sound timber at trunks and tusks. The two leaf-mounted heads add dead load."
+   ],
+   "Facade/15 yrs": [
+    6.5,
+    "The procession fits a long lintel, but large projecting elephant heads and the curled pull crowd the upper leaf."
+   ],
+   "Regret": [
+    5.0,
+    "Elephant bases put the most vulnerable trunks right beside the wet granite threshold."
+   ],
+   "Summer": [
+    8.0,
+    "Framed multi-panel leaf and frosted glass handle heat and glare well; brass is limited to two compact elephant heads and a right-side trunk pull, with simple lower panels."
+   ],
+   "Moisture": [
+    4.0,
+    "Carved elephant jamb bases sit directly on the mopped granite (prime rot, swelling, and termite-entry crevice), and heavy brass elephant heads + trunk pull create tarnish-bleed points."
+   ],
+   "Dust": [
+    4.0,
+    "~18 min/wk. Seven-elephant crown, beaded edges, two projecting brass elephant heads on the leaf, trunk-curl pull, and carved elephant jamb bases right at floor-mopping/dust-kick height; frosted glass with horizontal clear stripes is relatively easy to wipe."
+   ],
+   "Upkeep": [
+    6.0,
+    "Plain lower panels and simple striped frosted glass are easy to maintain, but two heavy projecting cast-brass elephant heads add hinge load and tarnish in crevices, and carved elephant jamb bases sit near mopped-floor moisture."
+   ],
+   "Tradition": [
+    7.0,
+    "Auspicious seven-elephant procession crown and elephant jamb bases signal royal welcome (*gaja-mangala*), though the two brass elephant heads on the leaf feel slightly decorative rather than devotional."
+   ]
+  },
+  "practical": 5.72,
+  "overall": 7.11
+ },
+ {
+  "no": 15,
+  "id": "R4-N06",
+  "name": "Kalasha and mango-leaf thoranam",
+  "file": "outputs/R4/N06_v1.png",
+  "looks": 8.8,
+  "lens": {
+   "Security/use": [
+    5.0,
+    "Crown bells can rattle in gusts, and the mango-leaf pull ends need blunt edges."
+   ],
+   "Build/cost": [
+    7.0,
+    "Medium \u00b7 7\u201310 wk \u00b7 50\u201385 h. Hardest is keeping the mango-leaf tips crisp and the bells level. The cast kalasha\u2019s thin leaves also need clean finishing."
+   ],
+   "Facade/15 yrs": [
+    7.0,
+    "The thoranam casts a readable scalloped shadow, though the second kalasha repeats the crown accent at eye level."
+   ],
+   "Regret": [
+    5.0,
+    "The leaf is easy to maintain, but wind at the open end can make the overhead bells audible long after their novelty wears off."
+   ],
+   "Summer": [
+    7.0,
+    "Frosted mango-leaf glass and framed lower panels are summer-friendly, but hanging brass bells in the head, the brass kalasha centrepiece, and right-side brass pull add hot metal and lacquer-fade points."
+   ],
+   "Moisture": [
+    4.0,
+    "Hanging brass bells under the thoranam crown corrode and drip verdigris in monsoon air, coconut-palm jamb carvings reach the wet floor, and brass kalasha adds a bleed seam."
+   ],
+   "Dust": [
+    3.0,
+    "~25 min/wk. Carved mango-leaf thoranam crown with small hanging brass bells (hard to dust without tangling or clinking), coconut-palm jambs, and a projecting cast-brass purna kalasha on the leaf trap fine Tirupati dust everywhere."
+   ],
+   "Upkeep": [
+    4.0,
+    "Small hanging brass bells along the carved mango-leaf thoranam tarnish, corrode at thin hooks, and rattle/snap in verandah wind; deeply carved coconut-palm jambs and custom etched mango-leaf glass add further upkeep."
+   ],
+   "Tradition": [
+    9.0,
+    "Purest non-deity *mangala* design: carved mango-leaf *thoranam* with brass bells and central *purna kalasha* in the crown, echoed by a brass *purna kalasha* on the upper leaf \u2014 universally welcomed by all elders."
+   ]
+  },
+  "practical": 5.67,
+  "overall": 7.24
+ },
+ {
+  "no": 16,
+  "id": "R4-N08",
+  "name": "Lotus throughout",
+  "file": "outputs/R4/N08_v1.png",
+  "looks": 9.2,
+  "lens": {
+   "Security/use": [
+    6.0,
+    "Frosted side-lights help after dark, but the 400 mm brass lotus crowds the viewer and presents projecting petals."
+   ],
+   "Build/cost": [
+    7.0,
+    "Medium \u00b7 7\u201310 wk \u00b7 50\u201385 h. Hardest is producing a flat-seating 400 mm lotus casting with crisp petal edges and modest weight. A single template can repeat the jamb rosettes."
+   ],
+   "Facade/15 yrs": [
+    8.0,
+    "The pond frieze runs naturally across the opening, but three bright lotus flowers can line up across the lit facade."
+   ],
+   "Regret": [
+    6.0,
+    "The broad lotus silhouette will age gracefully, but its projecting petals and four rosette bands multiply brushing time."
+   ],
+   "Summer": [
+    8.0,
+    "Framed multi-panel leaf and frosted glass with a single etched lotus handle dry heat and glare well; only drawbacks are the large 400 mm cast brass lotus and sun-side right pull."
+   ],
+   "Moisture": [
+    5.0,
+    "Stacked lotus-rosette jambs run right down to the mopped threshold and the large 400 mm cast brass lotus has a wide perimeter seam; monolithic frosted glass and plain lower leaf help."
+   ],
+   "Dust": [
+    4.0,
+    "~19 min/wk. Carved lotus-pond crown, stacked lotus-rosette jambs, large 400 mm cast-brass lotus with overlapping petal crevices on the leaf, and frosted etched glass behind bars require patient brush-and-cloth work."
+   ],
+   "Upkeep": [
+    6.0,
+    "Clean lower panels and a single removable cast-brass lotus keep leaf maintenance moderate; stacked lotus-rosette jambs add hand-sanding labor and custom long-stem lotus etched glass requires stencil matching if broken."
+   ],
+   "Tradition": [
+    8.0,
+    "Harmonious lotus-pond crown, stacked lotus jambs, and large brass lotus medallion; pure, auspicious, and non-sectarian, though a touch quiet compared to Gaja Lakshmi or *thoranam* doors."
+   ]
+  },
+  "practical": 6.44,
+  "overall": 7.82
+ },
+ {
+  "no": 17,
+  "id": "R4-N99c",
+  "name": "Calm fan-crown casing, plain leaf, reeded glass",
+  "file": "outputs/R4/N99c_v1.png",
+  "looks": 8.9,
+  "lens": {
+   "Security/use": [
+    8.0,
+    "Plain leaf gives a clear viewer location and the simple bar pull has rounded returns."
+   ],
+   "Build/cost": [
+    9.0,
+    "Low \u00b7 5\u20137 wk \u00b7 20\u201335 h. Hardest is matching fan radii and carrying the adjoining scrolls neatly into the jamb pattern. Plain leaf and reeded glass rely on routine fabrication."
+   ],
+   "Facade/15 yrs": [
+    9.7,
+    "The low fans and slender carved jambs frame a tall field of timber with just enough shadow to outline it."
+   ],
+   "Regret": [
+    8.0,
+    "The fan crown gives a plain leaf character, though the carved side strips still reach the wet sill."
+   ],
+   "Summer": [
+    6.0,
+    "Very low brass area keeps touch heat down, but the wide single plain teak panel has higher checking risk in 45 \u00b0C dry wind and clear reeded glass lets in strong afternoon glare/heat."
+   ],
+   "Moisture": [
+    6.0,
+    "Plain smooth teak leaf and monolithic reeded glass resist moisture well, and the low fan crown is shallow, but continuous carved jamb mouldings still meet the wet floor."
+   ],
+   "Dust": [
+    7.0,
+    "~10 min/wk. Plain teak leaf and simple slim pull wipe clean in seconds; only the low-relief fan-crown, carved vine jambs, and vertically reeded glass behind horizontal bars add weekly dusting time."
+   ],
+   "Upkeep": [
+    9.0,
+    "Plain teak leaf with slim brass pull is light on hinges and effortless to strip/re-polish; shallow fan-crown and rosette casing sands reasonably fast, and stock clear reeded glass is instantly replaceable at any Tirupati glass shop."
+   ],
+   "Tradition": [
+    4.0,
+    "Calm carved fan-crown casing is neat, but the completely bare teak leaf lacks any recognizable South Indian *mangala* emblem, reading as a generic villa door to visiting elders."
+   ]
+  },
+  "practical": 7.41,
+  "overall": 8.16
+ },
+ {
+  "no": 18,
+  "id": "R4-M01",
+  "name": "Rich crown, flush leaf",
+  "file": "outputs/R4/M01_v1.png",
+  "looks": 8.7,
+  "lens": {
+   "Security/use": [
+    8.0,
+    "Flush teak accepts a viewer between the brass lines, with keypad clearance dependent on pull placement."
+   ],
+   "Build/cost": [
+    7.0,
+    "High \u00b7 7\u201311 wk \u00b7 65\u2013105 h. Hardest is reading Lakshmi, elephants, cows and peacocks in one compact crown. Four flush inlays must also stay level as teak moves."
+   ],
+   "Facade/15 yrs": [
+    8.0,
+    "Quiet jambs carry the animal crown well, though four brass lines add another set of stripes across the leaf."
+   ],
+   "Regret": [
+    7.0,
+    "Smooth jambs are sensible, but a slight tilt in any of the four brass lines will show against the straight granite bands."
+   ],
+   "Summer": [
+    4.0,
+    "Wide flush teak slab with four thin horizontal brass inlay strips and a brass jamb line is high-risk for brass popping/gapping in dry summer heat; long right-side brass pull heats up and clear fluted glass adds glare."
+   ],
+   "Moisture": [
+    7.0,
+    "Plain smooth jambs and flush teak leaf shed mopping splash cleanly with monolithic fluted glass; four horizontal brass inlay strips and the carved right crown edge are the main moisture seams."
+   ],
+   "Dust": [
+    7.0,
+    "~10 min/wk. Flush teak leaf with four thin brass inlay strips, plain jambs, and a long slim pull are effortless to wipe; cleaning is concentrated on the deeply carved Gaja Lakshmi/elephant/cow/peacock crown and the vertically fluted side-light glass."
+   ],
+   "Upkeep": [
+    7.0,
+    "Plain jambs and stock clear reeded glass keep casing and glazing upkeep very low; however, four thin flush brass inlay strips across the flush leaf complicate sanding/re-polishing and risk slight edge-lifting in 40\u201345 \u00b0C summers."
+   ],
+   "Tradition": [
+    7.0,
+    "Rich Gaja Lakshmi, elephant, cow, and peacock crown carries full traditional authority, but the flush modern leaf with four thin horizontal brass strips creates a slight stylistic disconnect below it."
+   ]
+  },
+  "practical": 6.89,
+  "overall": 7.79
+ },
+ {
+  "no": 19,
+  "id": "R4-M04",
+  "name": "Carved bases and crown, studded leaf",
+  "file": "outputs/R4/M04_v1.png",
+  "looks": 9.0,
+  "lens": {
+   "Security/use": [
+    6.0,
+    "Lever is easy to press, but the ring knocker can pinch and the stud border crowds a tall lock plate."
+   ],
+   "Build/cost": [
+    8.0,
+    "Medium \u00b7 6\u20139 wk \u00b7 35\u201365 h. Hardest is keeping the stud perimeter evenly spaced through the corners and clear of the latch and stops. The parrot-and-lotus carving is confined to the head."
+   ],
+   "Facade/15 yrs": [
+    8.0,
+    "The stud border gives the plain leaf presence, though porch light could outline every stud around the knocker."
+   ],
+   "Regret": [
+    6.0,
+    "A lever remains convenient, but the right kalasha base sits directly in splash and every border stud interrupts refinishing."
+   ],
+   "Summer": [
+    5.0,
+    "Brass studs lining the moulded border, central brass ring knocker, and right-side lever create multiple hot-metal points; reeded glass admits glare and wide single panel risks checking."
+   ],
+   "Moisture": [
+    4.0,
+    "Carved kalasha jamb bases sit on the wet granite floor (rot/termite risk), and dozens of brass studs around the leaf perimeter create repeated water-ingress and tannin-bleed pinholes."
+   ],
+   "Dust": [
+    5.0,
+    "~16 min/wk. Plain jambs help, but the carved lotus/parrot crown, carved kalasha jamb bases near the floor, perimeter row of brass studs (each stud rim traps dust), ring knocker, and reeded glass behind bars add fiddly wiping."
+   ],
+   "Upkeep": [
+    5.0,
+    "Perimeter brass studs (25+ pieces) on the leaf force tedious masking or removal every PU cycle and tarnish unevenly; carved kalasha jamb bases sit right at mopped-floor splash height, though stock reeded glass is a plus."
+   ],
+   "Tradition": [
+    6.0,
+    "Carved lotus-and-parrot crown and kalasha jamb bases add warmth, and the studded border hints at Chettinad craft, but the ring knocker + lever on a plain field feels more heritage-bungalow than devotional entrance."
+   ]
+  },
+  "practical": 5.89,
+  "overall": 7.45
+ },
+ {
+  "no": 20,
+  "id": "R4-M06",
+  "name": "Murugan frame, Lakshmi door",
+  "file": "outputs/R4/M06_v1.png",
+  "looks": 8.7,
+  "lens": {
+   "Security/use": [
+    6.0,
+    "Lotus pull is graspable, but plaque and panel moulding constrain viewer and keypad locations."
+   ],
+   "Build/cost": [
+    6.0,
+    "High \u00b7 8\u201312 wk \u00b7 75\u2013125 h. Hardest is getting the eye-level Lakshmi plaque crisp and correctly proportioned while matching the brass vel and pull finish."
+   ],
+   "Facade/15 yrs": [
+    7.0,
+    "Reeded panes give the peacock crown breathing room, but the gold plaque pulls attention away from its central vel."
+   ],
+   "Regret": [
+    6.0,
+    "The open lower field is practical, but a bright plaque, brass vel and feather jambs compete once the metals begin to patinate unevenly."
+   ],
+   "Summer": [
+    5.0,
+    "Large hammered brass Lakshmi plaque, crown brass vel, and right-side brass pull absorb radiant heat; clear fluted glass adds solar heat gain and deeply carved peacock-feather right jambs weather unevenly in UV."
+   ],
+   "Moisture": [
+    4.0,
+    "Peacock-feather jamb carvings extend to the floor, central brass vel in the crown risks runoff staining, and the large brass Lakshmi plaque adds a wide moisture-trapping seam."
+   ],
+   "Dust": [
+    3.0,
+    "~23 min/wk. Deep peacock/rooster-flag crown with central vel, peacock-feather jambs, detailed cast-brass Lakshmi plaque in a framed upper panel, and vertically fluted glass behind horizontal bars all accumulate dry-season dust."
+   ],
+   "Upkeep": [
+    6.0,
+    "Stock clear reeded glass is easy to replace, but the heavy brass Lakshmi plaque and brass vel in the head increase re-lacquering workload, and deep peacock-feather jambs plus ornate crown slow down every re-polish cycle."
+   ],
+   "Tradition": [
+    7.0,
+    "Pairs a Murugan *vel*-and-peacock crown with a brass Lakshmi plaque on the upper leaf; both are respectfully high, though mixing Murugan on the lintel and Lakshmi on the moving leaf is less cohesive than dedicated sets."
+   ]
+  },
+  "practical": 5.56,
+  "overall": 7.13
+ },
+ {
+  "no": 21,
+  "id": "R4-S01",
+  "name": "Classic six-panel teak",
+  "file": "outputs/R4/S01_v1.png",
+  "looks": 8.8,
+  "lens": {
+   "Security/use": [
+    6.0,
+    "Round knob requires grip and wrist rotation, and the six raised panels restrict flat mounting."
+   ],
+   "Build/cost": [
+    10.0,
+    "Low \u00b7 4\u20136 wk \u00b7 4\u201310 h. Hardest is keeping the six raised panels evenly profiled and free to move inside a square frame. Stock hardware and reeded panes give a close match."
+   ],
+   "Facade/15 yrs": [
+    9.0,
+    "Six fielded panels give the wood depth in daylight and a familiar silhouette as the brass knob darkens with age."
+   ],
+   "Regret": [
+    8.5,
+    "Familiar raised panels are straightforward to reproduce and refinish, though the round knob demands a dry, free hand."
+   ],
+   "Summer": [
+    9.0,
+    "Classic six-panel floating teak construction is the most stable against 45 \u00b0C dry-wind warping/splitting; minimal brass (small knob only) and plain moulded casing make UV recoating effortless."
+   ],
+   "Moisture": [
+    7.0,
+    "Plain moulded casing, classic six raised panels with clean profiles, minimal brass (knob/keyhole), and monolithic fluted glass; only the horizontal panel ledges and thin bead line need care."
+   ],
+   "Dust": [
+    7.0,
+    "~10 min/wk. Plain moulded casing with a thin bead line and classic six raised panels are straightforward to wipe with a damp microfiber cloth; the six panel ledges and vertically fluted side-light glass account for most of the time."
+   ],
+   "Upkeep": [
+    9.0,
+    "Classic six-panel stile-and-rail teak handles Tirupati humidity swings without warping, sands cleanly with zero inlays or studs, carries minimal hinge weight, has only a brass knob/keyhole to maintain, and uses stock clear reeded glass."
+   ],
+   "Tradition": [
+    2.0,
+    "Classic six-panel western colonial leaf with a plain moulded casing and brass knob; completely devoid of South Indian *mangala* motifs and feels like an interior bedroom or western suburban door."
+   ]
+  },
+  "practical": 7.5,
+  "overall": 8.15
+ },
+ {
+  "no": 22,
+  "id": "R4-S03",
+  "name": "Teak with small brass Om",
+  "file": "outputs/R4/S03_v1.png",
+  "looks": 9.2,
+  "lens": {
+   "Security/use": [
+    8.0,
+    "Flat leaf and frosted glass combine straightforward hardware fitting with good night privacy."
+   ],
+   "Build/cost": [
+    9.0,
+    "Low \u00b7 4\u20136 wk \u00b7 4\u201310 h. Hardest is keeping the thin brass border flush and straight around the corners. A small Om and plain acid-frosted panes simplify sourcing."
+   ],
+   "Facade/15 yrs": [
+    8.5,
+    "The small Om has generous teak around it, although the continuous brass outline may look bright beside lit frost."
+   ],
+   "Regret": [
+    9.0,
+    "One small Om carries the meaning, leaving a wipeable leaf and plain frosted panes that need no matched artwork."
+   ],
+   "Summer": [
+    5.0,
+    "Acid-frosted glass is great for glare and heat, but the smooth single teak leaf with a thin flush brass border risks checking and inlay separation, plus a long right-side brass bar pull."
+   ],
+   "Moisture": [
+    9.0,
+    "Smooth flush teak leaf, plain smooth jambs, minimal dentil head, tiny brass Om, and monolithic acid-frosted glass leave almost no water traps, crevices, or floor-level carving."
+   ],
+   "Dust": [
+    9.0,
+    "~5 min/wk. Smooth teak leaf with a single small brass Om, flush thin brass border, plain jambs, simple bar pull, and smooth acid-frosted glass; only the small head dentil band needs an occasional dry-brush pass."
+   ],
+   "Upkeep": [
+    8.0,
+    "Plain casing, stock acid-frosted glass, and a single small removable brass Om make upkeep very low; only the thin flush brass perimeter border on the leaf requires careful sanding/masking and risks slight lifting over 10\u201315 years."
+   ],
+   "Tradition": [
+    5.0,
+    "A single brass *Om* at eye level is respectful and clean, but paired with a bare dentil casing it feels too minimal and stark for a grand South Indian main entrance (*simhadvara*)."
+   ]
+  },
+  "practical": 7.83,
+  "overall": 8.52
+ },
+ {
+  "no": 23,
+  "id": "R4-S04",
+  "name": "Two-panel with brass kalasha",
+  "file": "outputs/R4/S04_v1.png",
+  "looks": 8.6,
+  "lens": {
+   "Security/use": [
+    7.0,
+    "Compact D-pull works well, but the tall moulded panels and central kalasha narrow viewer and keypad placement."
+   ],
+   "Build/cost": [
+    9.0,
+    "Low \u00b7 4\u20136 wk \u00b7 6\u201314 h. Hardest is keeping the two long raised panels flat and the kalasha centred on the narrow divider. D-pull and bordered frosting are straightforward."
+   ],
+   "Facade/15 yrs": [
+    9.1,
+    "Twin tall panels counter the horizontal stone bands and the little kalasha gives them a common centre."
+   ],
+   "Regret": [
+    9.5,
+    "Two framed panels, a graspable D-pull and a small kalasha give the achari a clear design with few exposed details to maintain."
+   ],
+   "Summer": [
+    9.0,
+    "Framed two-panel teak leaf handles seasonal movement cleanly, frosted glass with a clear border cuts afternoon glare/heat, brass is minimal (tiny kalasha + compact D-pull), and plain jambs recoat easily."
+   ],
+   "Moisture": [
+    8.0,
+    "Plain jambs, two clean tall raised panels, small high-mounted brass kalasha, and monolithic frosted glass shed water well; only the small dentil head and panel ledges hold minor dampness."
+   ],
+   "Dust": [
+    8.0,
+    "~7 min/wk. Two tall clean raised panels, plain jambs, simple brass D-pull, and frosted glass with a clear border wipe down quickly; only the small brass kalasha and head dentil band trap minor dust."
+   ],
+   "Upkeep": [
+    9.0,
+    "Two tall raised panels with a single small removable brass kalasha and simple D-pull offer huge clean sanding planes and low hinge load; simple dentil head and basic clear-border frosted glass are cheap to maintain and match locally."
+   ],
+   "Tradition": [
+    6.0,
+    "Two tall raised panels with a small brass *kalasha* at eye level is neat and auspicious in spirit, but the tiny *kalasha* and plain dentil head lack the stature elders expect at the main threshold."
+   ]
+  },
+  "practical": 8.29,
+  "overall": 8.45
+ },
+ {
+  "no": 24,
+  "id": "R4-S08",
+  "name": "Single lotus medallion",
+  "file": "outputs/R4/S08_v3.png",
+  "looks": 8.7,
+  "lens": {
+   "Security/use": [
+    8.0,
+    "Lever and frosted lotus glass are practical, but the large medallion occupies the natural viewer location."
+   ],
+   "Build/cost": [
+    8.0,
+    "Medium \u00b7 5\u20138 wk \u00b7 22\u201340 h. Hardest is giving the 400 mm lotus even relief and a true circular bead border. The isolated motif makes a trial carving practical."
+   ],
+   "Facade/15 yrs": [
+    8.0,
+    "The carved lotus reads as one strong circle, though its enclosing beads can become the brightest feature at night."
+   ],
+   "Regret": [
+    8.4,
+    "One carved lotus and a lever are enough, though dust will pick out the bead ring around the medallion."
+   ],
+   "Summer": [
+    7.0,
+    "Frosted glass diffuses sun and the compact brass lever limits hot-metal touch, but the smooth single teak leaf with a brass bead border has moderate checking/inlay-gap risk in dry heat."
+   ],
+   "Moisture": [
+    8.0,
+    "Plain smooth jambs and smooth lower leaf resist mopping splash well with monolithic frosted glass; single upper carved lotus medallion sits dry, leaving only the brass bead border as a minor seam."
+   ],
+   "Dust": [
+    8.0,
+    "~7 min/wk. Plain casing with a subtle beaded inner edge, smooth teak leaf, simple brass lever, and frosted glass are very easy to maintain; the single 400 mm carved lotus medallion is the only real dust-catching detail."
+   ],
+   "Upkeep": [
+    7.0,
+    "Plain casing with beaded inner edge and a single brass lever keep hardware/frame upkeep low; the carved lotus medallion with brass bead border on the leaf needs careful hand-sanding around the beads, and etched lotus glass needs stencil matching."
+   ],
+   "Tradition": [
+    6.0,
+    "Single carved lotus medallion on the upper half with a beaded inner edge is tasteful and calm, yet too understated on the crown to create a strong welcoming *mangala* statement."
+   ]
+  },
+  "practical": 7.6,
+  "overall": 8.15
+ },
+ {
+  "no": 25,
+  "id": "R4-S99d",
+  "name": "Plain framed teak slab, slim brass pull",
+  "file": "outputs/R4/S99d_v1.png",
+  "looks": 9.0,
+  "lens": {
+   "Security/use": [
+    9.0,
+    "Plain framed slab, compact rounded pull and undecorated casing give the most flexibility for hardware and a viewer."
+   ],
+   "Build/cost": [
+    10.0,
+    "Low \u00b7 4\u20136 wk \u00b7 0\u20134 h. Hardest is keeping the broad teak field flat and colour-matched. Stock pull, simple frame and straight glazing give the highest render fidelity."
+   ],
+   "Facade/15 yrs": [
+    8.8,
+    "The recessed teak field and black threshold make a handsome pair, though the bars carry much of the distant detail."
+   ],
+   "Regret": [
+    9.2,
+    "Plain jambs and one framed field are easy to wipe and recoat, provided the joinery allows the wide teak field to move."
+   ],
+   "Summer": [
+    7.0,
+    "Minimal brass (slim D-pull only) and plain casing make UV maintenance easy, though the wide single teak slab has higher movement/checking risk than multi-panel doors and reeded glass lets in glare."
+   ],
+   "Moisture": [
+    9.0,
+    "Best moisture geometry: plain framed teak slab, completely smooth jambs, no projecting crown, minimal brass hardware, and monolithic reeded glass\u2014easy to seal, wipe dry, and inspect for pests."
+   ],
+   "Dust": [
+    10.0,
+    "~4 min/wk. Plain framed teak slab with zero crown carving, zero jamb carving, minimal panel ledges, and a slim brass pull; only the horizontal bars and reeded glass need a quick weekly pass."
+   ],
+   "Upkeep": [
+    10.0,
+    "Plain framed teak slab, plain casing, slim brass pull, and stock clear reeded glass: zero carving traps, zero inlays/studs, lightest leaf for minimal hinge sag, fastest PU re-polish, and instant local glass replacement."
+   ],
+   "Tradition": [
+    1.0,
+    "Bare framed teak slab with a slim brass pull and zero auspicious symbols; reads as a utilitarian office or apartment-corridor door and will disappoint Telugu/Tamil elders."
+   ]
+  },
+  "practical": 8.22,
+  "overall": 8.61
+ },
+ {
+  "no": 26,
+  "id": "R3-A",
+  "name": "\u2605 Chettinad PLUS (refined)",
+  "file": "outputs/R3/PLUS_CH_v2.png",
+  "looks": 8.8,
+  "lens": {
+   "Security/use": [
+    4.0,
+    "Six projecting bosses and a swinging yali ring add child-height contact points and pinch risk."
+   ],
+   "Build/cost": [
+    2.0,
+    "Very high \u00b7 13\u201318 wk \u00b7 150\u2013230 h. Hardest is marrying six flat, uniformly hammered brass skins to a moving timber leaf. The Lakshmi crown, yali knocker and custom screens compound fitting and hinge-load risk."
+   ],
+   "Facade/15 yrs": [
+    4.0,
+    "Six hammered brass fields, their bosses and the crown studs concentrate too much reflected light at the wall end."
+   ],
+   "Regret": [
+    2.5,
+    "Six hammered panels will age differently where touched, and the yali ring can leave a bright strike mark at their centre."
+   ],
+   "Summer": [
+    2.0,
+    "Six large hammered-brass panels (3\u00d72) with cast lotus bosses, heavy yali ring knocker, right-side lever, and brass lattice screens turn the door into a heat radiator and burn to the touch in afternoon sun."
+   ],
+   "Moisture": [
+    2.0,
+    "Six large hammered-brass panels create massive brass-to-teak corrosion/bleed seams, projecting yali corbels and deep crown catch right-side rain, and complex lattice screens + carved jamb bases trap dampness."
+   ],
+   "Dust": [
+    1.0,
+    "~38 min/wk. Heavy Gaja Lakshmi crown with projecting yali corbels, six hammered-brass panels with raised lotus bosses (hammered texture holds fine dust), yali ring knocker, beaded panel borders, fluted jambs, and dense X-lattice side-light screens behind bars."
+   ],
+   "Upkeep": [
+    2.0,
+    "Six large hammered-brass panels (3\u00d72), six lotus bosses, heavy yali knocker, studded crown, and undercut yali corbels create severe hinge load, massive brass tarnish/re-lacquer work, and a PU masking nightmare; custom lattice screens trap dust and are hard to repair."
+   ],
+   "Tradition": [
+    9.0,
+    "Commanding Chettinad mansion stature: Gaja Lakshmi in a haloed *lalata-bimbam* crown flanked by elephants, peacocks, and cows, *yali* corbels, and six hammered-brass lotus panels with a *yali* ring knocker."
+   ]
+  },
+  "practical": 3.17,
+  "overall": 5.99
+ },
+ {
+  "no": 27,
+  "id": "R3-B",
+  "name": "\u2605 Murugan PLUS (refined)",
+  "file": "outputs/R3/PLUS_MU_v1.png",
+  "looks": 9.0,
+  "lens": {
+   "Security/use": [
+    5.0,
+    "Tall vel and deep feather panels leave little uninterrupted teak near the long finial pull and viewer zone."
+   ],
+   "Build/cost": [
+    3.0,
+    "Very high \u00b7 12\u201317 wk \u00b7 165\u2013245 h. Hardest is matching feather relief in the head, jambs and three leaf panels to two fabricated feather screens. Deep panels raise leaf weight even without large brass skins."
+   ],
+   "Facade/15 yrs": [
+    4.3,
+    "Feather screens extend the relief from edge to edge, making the central vel difficult to isolate from the road."
+   ],
+   "Regret": [
+    1.5,
+    "Feather screens behind bars are hard to reach, while every tail, brass eye and feather panel must align for the composition to work."
+   ],
+   "Summer": [
+    5.0,
+    "Multi-panel teak construction is decent, but the long right-side brass pull, brass vel, dense brass feather-eye side screens, and deeply undercut right-jamb carvings suffer under direct sun and UV."
+   ],
+   "Moisture": [
+    3.0,
+    "Full-height deeply carved peacock jambs touch the wet floor, deep undercut crown and lower feather carvings trap water, and ornate pierced feather side-light screens hold wind-driven rain."
+   ],
+   "Dust": [
+    1.0,
+    "~40 min/wk. Deep undercut fan-tailed peacock crown with rooster niches, beaded borders everywhere, full-height peacock-and-vine jambs, deeply carved peacock/vel and feather leaf panels, ornate engraved pull, and dense aligned feather-motif side-light screens."
+   ],
+   "Upkeep": [
+    3.0,
+    "Deeply undercut peacock crown, carved leaf panels with brass vel, and custom-aligned feather metal/wood screens in both side-lights create heavy re-polish labor, severe dust/cobweb trapping, and difficult local screen/glass repair."
+   ],
+   "Tradition": [
+    8.0,
+    "Proud, cohesive Murugan design: fan-tailed peacock crown, *seval* rooster flags, brass *vel* on the upper leaf, and peacock-feather jambs; impressive craftsmanship, slightly dense visually."
+   ]
+  },
+  "practical": 3.76,
+  "overall": 6.38
+ },
+ {
+  "no": 28,
+  "id": "R3-S5",
+  "name": "Simple \u00b7 Kolam brass inlay",
+  "file": "outputs/R3/S_S5_v2.png",
+  "looks": 9.1,
+  "lens": {
+   "Security/use": [
+    8.0,
+    "Flush kolam avoids snags, though the long left pull can share the space a keypad needs."
+   ],
+   "Build/cost": [
+    7.0,
+    "Medium \u00b7 6\u20139 wk \u00b7 8\u201318 h. Hardest is cutting flush brass kolam crossings and reproducing the same curves in paired screens without visible joints. Inlay bench time is additional."
+   ],
+   "Facade/15 yrs": [
+    8.0,
+    "The brass kolam stays legible on open teak, but matching loops in the screens cross the horizontal bars."
+   ],
+   "Regret": [
+    6.0,
+    "The kolam has lasting meaning, but one lifted inlay loop catches a cloth and breaks the continuous line."
+   ],
+   "Summer": [
+    3.0,
+    "Wide single flush teak slab with an intricate flush brass kolam inlay is very prone to brass lifting/gapping as teak shrinks in dry heat; open brass kolam screens and thin brass head line add heat/expansion issues (left-side pull is the only plus)."
+   ],
+   "Moisture": [
+    6.0,
+    "Smooth teak jambs and flush leaf shed mopping splash well, but the intricate flush brass kolam inlay has extensive metal-to-wood seam length and the ornate side-light grilles trap dampness."
+   ],
+   "Dust": [
+    8.0,
+    "~8 min/wk. Plain teak leaf with flush brass kolam inlay wipes completely flat, paired with plain jambs, a thin brass head line, and a straight bar pull; only the decorative kolam side-light screens add extra nooks to wipe."
+   ],
+   "Upkeep": [
+    4.0,
+    "Intricate flush brass kolam inlay across the centre of the leaf makes sanding/re-polishing extremely risky (sanding scratches brass; brass edges lift in 45 \u00b0C heat/humidity), and custom kolam side-light grilles complicate glass cleaning and replacement."
+   ],
+   "Tradition": [
+    6.0,
+    "Flush brass *kolam* inlay on the leaf and matching *kolam* screens are charmingly South Indian, but the bare flat head lacks a traditional *lalata-bimbam* crown or threshold stature."
+   ]
+  },
+  "practical": 6.22,
+  "overall": 7.66
+ },
+ {
+  "no": 29,
+  "id": "R3-S6",
+  "name": "Simple \u00b7 Nandi & bells",
+  "file": "outputs/R3/S_S6_v2.png",
+  "looks": 8.9,
+  "lens": {
+   "Security/use": [
+    4.0,
+    "The bell is the grip itself, and seven crown bells can sound in wind."
+   ],
+   "Build/cost": [
+    7.0,
+    "Medium \u00b7 6\u20139 wk \u00b7 40\u201370 h. Hardest is matching the two projecting Nandi corbels while making seven bell mounts secure and the bell-shaped pull comfortable."
+   ],
+   "Facade/15 yrs": [
+    7.0,
+    "The low bell row suits the long facade, though the bell pull and scroll band both draw attention at waist height."
+   ],
+   "Regret": [
+    4.0,
+    "Seven overhead bells can sound in a crosswind, and a bell-shaped daily pull gives little choice of grip."
+   ],
+   "Summer": [
+    8.0,
+    "Framed 3-panel teak leaf with plain rails/stiles handles summer movement well and keeps brass off the leaf surface; only minor drawbacks are the right-side bell pull and small head bells."
+   ],
+   "Moisture": [
+    4.0,
+    "Projecting Nandi corbels and seven hanging brass bells catch wind-driven rain and drip verdigris; dense vertical-and-horizontal side-light grilles add dozens of moisture-trapping joints."
+   ],
+   "Dust": [
+    3.0,
+    "~26 min/wk. Projecting Nandi corbels on both sides, a row of seven small hanging brass bells across the head, a hanging bell pull on the leaf, a carved scroll band across the centre, and tight vertical+horizontal lattice grids in the side-lights."
+   ],
+   "Upkeep": [
+    3.0,
+    "Seven hanging brass bells on the lintel plus a hanging bell pull are prone to tarnish, loose rings, and wind rattle; protruding carved Nandi corbels have fragile horns/ears, and dense grid grilles make side-light glass replacement difficult."
+   ],
+   "Tradition": [
+    7.0,
+    "Nandi corbels and a row of seven temple bells along the lintel evoke a serene Shaivite temple verandah, though the horizontal scroll sits mid-leaf and the overall look is slightly austere."
+   ]
+  },
+  "practical": 5.22,
+  "overall": 7.06
+ },
+ {
+  "no": 30,
+  "id": "R3-S4",
+  "name": "Simple \u00b7 Lotus columns",
+  "file": "outputs/R3/S_S4_v3.png",
+  "looks": 8.6,
+  "lens": {
+   "Security/use": [
+    5.0,
+    "Recessed pull limits a full-hand grip, and the studded brass stripe occupies the digital-lock zone."
+   ],
+   "Build/cost": [
+    7.0,
+    "Medium \u00b7 6\u20139 wk \u00b7 30\u201355 h. Hardest is setting the budded brass stripe and recessed grip on the grooved leaf without compromising the lock stile. Duplicate lotus screens need a jig."
+   ],
+   "Facade/15 yrs": [
+    7.5,
+    "The tall lotus columns lift the low lintel, but the broad brass handle strip weights the leaf to one side."
+   ],
+   "Regret": [
+    6.0,
+    "Vertical grooves shed dust better than horizontal shelves, but the inset grip leaves little room for fingers beside the brass buds."
+   ],
+   "Summer": [
+    5.0,
+    "V-grooved flush leaf with a wide vertical brass strip of lotus buds risks differential expansion and scorching along the sun-side right; open brass-lotus side screens offer little glare/heat blocking."
+   ],
+   "Moisture": [
+    6.0,
+    "Plain lower casing and V-grooved leaf are manageable, though carved lotus-pilaster bases sit near the mopped floor, V-grooves hold humidity, and vertical brass lotus-bud stripe adds seam length."
+   ],
+   "Dust": [
+    6.0,
+    "~13 min/wk. V-grooved vertical leaf with an off-centre brass lotus-bud strip and lotus pilasters are moderate to dust, though the vertical V-grooves, raised buds, lotus capitals/bases, and decorative lotus side-light grilles add extra crevices."
+   ],
+   "Upkeep": [
+    6.0,
+    "V-grooved leaf and lotus pilasters are moderately easy to re-polish, but the vertical off-centre brass stripe with multiple small lotus-bud studs adds masking/tarnish effort, and custom lotus-stem side-light bars complicate glass service."
+   ],
+   "Tradition": [
+    5.0,
+    "Lotus pilasters and a small lotus crest are pleasant, but the asymmetric V-grooved leaf with an off-centre vertical brass stripe feels contemporary-minimalist rather than traditionally balanced (*vastu* symmetry)."
+   ]
+  },
+  "practical": 5.94,
+  "overall": 7.27
+ },
+ {
+  "no": 31,
+  "id": "R3-S2",
+  "name": "Simple \u00b7 Single Gaja Lakshmi panel",
+  "file": "outputs/R3/S_S2_v2.png",
+  "looks": 8.7,
+  "lens": {
+   "Security/use": [
+    6.0,
+    "Tight-looking grille and kick plate suit daily use, but the swinging ring and deep relief occupy usable leaf space."
+   ],
+   "Build/cost": [
+    5.0,
+    "High \u00b7 8\u201312 wk \u00b7 65\u2013105 h. Hardest is Lakshmi\u2019s face and hands in a deep eye-level relief, where errors show clearly. The thick upper panel and kick plate both count toward hinge load."
+   ],
+   "Facade/15 yrs": [
+    7.5,
+    "Deep carving above fielded teak gives a clear hierarchy, though the bright kick plate separates the leaf from the black sill."
+   ],
+   "Regret": [
+    6.0,
+    "A kick plate takes knocks, but polishing near the deep Gaja Lakshmi relief and cleaning the tight grille both take care."
+   ],
+   "Summer": [
+    8.0,
+    "Framed multi-panel leaf with quiet fielded lower panels resists warping, and the pull handle is on the **shaded left stile** away from afternoon sun; only minor cons are the brass kick plate and central ring."
+   ],
+   "Moisture": [
+    6.0,
+    "Brass kick plate actively shields the bottom rail from daily mopping splash (if silicone-bedded), and jambs are smooth; however, the deep Gaja Lakshmi leaf carving and dense lattice bars trap wind-driven rain."
+   ],
+   "Dust": [
+    4.0,
+    "~21 min/wk. Deeply carved Gaja Lakshmi panel at eye height, lotus-petal head band, ring pull, and very dense horizontal+vertical side-light grilles (far more bar intersections to wipe than standard horizontal bars); brass kick plate shows water/mop spots."
+   ],
+   "Upkeep": [
+    5.0,
+    "Deeply carved Gaja Lakshmi upper panel is a dust/re-polish trap, the brass kick plate at mopped-floor height scuffs and tarnishes rapidly from wet mops, and dense lattice side-light bars impede glass cleaning and replacement."
+   ],
+   "Tradition": [
+    6.0,
+    "Deeply carved Gaja Lakshmi panel is well above 1.2 m, but placing the primary deity on the moving door leaf (rather than the fixed lintel) while leaving the crown to a thin lotus-petal band weakens traditional *lalata-bimbam* hierarchy."
+   ]
+  },
+  "practical": 5.94,
+  "overall": 7.32
+ },
+ {
+  "no": 32,
+  "id": "R3-S8",
+  "name": "Simple \u00b7 Black & brass",
+  "file": "outputs/R3/S_S8_v3.png",
+  "looks": 8.5,
+  "lens": {
+   "Security/use": [
+    6.0,
+    "Straight pull is usable, but the large hammered brass panel complicates viewer drilling."
+   ],
+   "Build/cost": [
+    5.0,
+    "High \u00b7 8\u201312 wk \u00b7 45\u201380 h. Hardest is keeping the broad hammered brass panel seated flat with consistent colour and texture. Three metal skins and custom sun-ray screens add fitting time."
+   ],
+   "Facade/15 yrs": [
+    4.8,
+    "The black fillet picks up the granite beautifully, but a broad metal face and ray screens multiply evening highlights."
+   ],
+   "Regret": [
+    3.5,
+    "The broad hammered upper plate makes uneven patina the first thing visible in low sun, and sun-ray screens add awkward corners."
+   ],
+   "Summer": [
+    2.0,
+    "Huge hammered brass upper sheet, two lower brass panels, heat-absorbing black inner fillet, long sun-side right brass pull, and brass sun-ray screens make this the worst design for Tirupati summer heat."
+   ],
+   "Moisture": [
+    4.0,
+    "Large hammered-brass leaf panels (especially the lower two near floor splash) risk severe verdigris and tannin bleed; dense sun-ray side-light screens and yali-scroll frieze trap moisture."
+   ],
+   "Dust": [
+    4.0,
+    "~20 min/wk. Low yali-scroll frieze, three hammered-brass panels (micro-texture traps fine dust and fingerprints), ornate pull, and dense sun-ray/lotus side-light screens create many small metal-and-wood intersections to clean."
+   ],
+   "Upkeep": [
+    3.0,
+    "Three large hammered brass sheet panels add significant leaf weight and uneven tarnishing; the black inner fillet shows dust/chalking and complicates refinishing, while custom sun-ray side-light screens are hard to clean or repair."
+   ],
+   "Tradition": [
+    5.0,
+    "*Yali*-scroll frieze and hammered brass panels have rich texture, but the *yali* (guardian) without an auspicious deity or *kalasha* and the stark black inner fillet feel slightly severe and formal for a welcoming family home."
+   ]
+  },
+  "practical": 4.14,
+  "overall": 6.32
+ },
+ {
+  "no": 33,
+  "id": "F3-C08-1",
+  "name": "Annam Deepam \u00b7 Whole view (day)",
+  "file": "outputs/approved/F_V1_C08.png",
+  "looks": 8.0,
+  "lens": {
+   "Security/use": [
+    8.0,
+    "Left lantern lights the approach to the left-hand pull, though the deep swan panel crowds viewer placement."
+   ],
+   "Build/cost": [
+    8.0,
+    "Medium \u00b7 6\u20139 wk \u00b7 40\u201370 h. Hardest is matching the two annapakshi necks and keeping the standing deepam straight within the upper relief. Repeating one lotus mask makes the glazing predictable."
+   ],
+   "Facade/15 yrs": [
+    9.3,
+    "Two swans flank one clearly drawn lamp above open teak, giving a low square frame a recognisable centre."
+   ],
+   "Regret": [
+    8.0,
+    "The deepam and paired swans read as one scene above a wipeable lower field, though the lamp stem needs a crisp carving to read from the steps."
+   ],
+   "Summer": [
+    7.0,
+    "Pull handle is on the **shaded left stile** and frosted lotus-etched glass cuts glare, but the brass edge strip along the leaf risks differential expansion and the wide carved upper panel can check in dry wind."
+   ],
+   "Moisture": [
+    7.0,
+    "Clean smooth jambs, plain lower leaf, no heavy projecting crown, and monolithic lotus-etched glass shed rain and mop splash well; carved upper swan/deepam panel sits high and dry."
+   ],
+   "Dust": [
+    6.0,
+    "~12 min/wk. Plain smooth casing/jambs and clean lower leaf with a long slim brass pull are easy to wipe; dust collects mainly in the carved annapakshi swans, standing deepam, and lotus-pond relief on the upper leaf, plus lotus-etched glass."
+   ],
+   "Upkeep": [
+    6.0,
+    "Clean lower teak leaf and plain jambs are easy to re-polish, and the carved annapakshi-deepam panel is localized; however, the flush brass edge strip complicates sanding and custom lotus-etched glass requires local stencil matching."
+   ],
+   "Tradition": [
+    8.0,
+    "Lovely *annapakshi* swans facing a standing *deepam* over a lotus pond at upper-eye height; warm, poetic South Indian *mangala*, though the flat, uncarved outer frame lacks a traditional crown."
+   ]
+  },
+  "practical": 7.48,
+  "overall": 7.74
+ },
+ {
+  "no": 34,
+  "id": "MD-01",
+  "name": "Gaja Lakshmi classic",
+  "file": "outputs/approved/V1_MD-01.png",
+  "looks": null,
+  "lens": {
+   "Security/use": [
+    7.0,
+    "Brass lever allows palm operation, while the upper ornament and lower mouldings limit flat mounting."
+   ],
+   "Build/cost": [
+    4.0,
+    "Very high \u00b7 11\u201316 wk \u00b7 145\u2013220 h. Hardest is carving a convincing Lakshmi face amid deeply modelled elephants and fitting the tall arch under the verandah while retaining head clearance. Thick carved pillars add labour."
+   ],
+   "Facade/15 yrs": [
+    6.0,
+    "The high arch gives Lakshmi a strong silhouette but would rise through the wall stripes close to the right return."
+   ],
+   "Regret": [
+    5.0,
+    "The arch needs actual headroom above the elephants, and compressing it into the specified square crown would change the design substantially."
+   ],
+   "Summer": [
+    6.0,
+    "Multi-panel framed leaf with minimal brass and compact right-side lever handles heat well, but heavy deeply carved pillars on the sun-struck right jamb are prone to UV bleaching and micro-checking."
+   ],
+   "Moisture": [
+    2.0,
+    "Heavy arched Thiruvaachi crown creates a wide rain-catching ledge on the open right, and thick deeply carved pillars with elephant/lotus bases sit directly on the wet floor (severe rot/termite risk)."
+   ],
+   "Dust": [
+    3.0,
+    "~27 min/wk. Tall arched undercut Gaja Lakshmi crown (hard to reach and full of crevices), heavy carved lotus-and-creeper pillars with elephant bases at floor level, and closely spaced horizontal side-light bars."
+   ],
+   "Upkeep": [
+    5.0,
+    "Deeply undercut arched Gaja Lakshmi crown and heavy carved rosette/creeper pillars with elephant bases (near mopped floor) demand expensive hand-stripping every PU cycle; quiet lower leaf panels help keep leaf weight moderate."
+   ],
+   "Tradition": [
+    10.0,
+    "Archetypal South Indian *simhadvara*: arched *Thiruvaachi* crown with Gaja Lakshmi in the *lalata-bimbam* centre, elephant capitals, carved lotus-creeper pillars, and a *purna kalasha* on the upper leaf."
+   ]
+  },
+  "practical": 5.33,
+  "overall": 5.33
+ },
+ {
+  "no": 35,
+  "id": "MD-04",
+  "name": "Peacock court (Murugan)",
+  "file": "outputs/approved/V1_MD-04.png",
+  "looks": null,
+  "lens": {
+   "Security/use": [
+    9.0,
+    "Keypad lever is already integrated below the feather fan, with a side lantern and overhead lights for approach."
+   ],
+   "Build/cost": [
+    6.0,
+    "High \u00b7 8\u201312 wk \u00b7 65\u2013105 h. Hardest is matching the two long curved side-light feather ornaments to the scalloped crown and carved fan. The plain lower field limits added moving weight."
+   ],
+   "Facade/15 yrs": [
+    7.0,
+    "The paired birds give the crest a clear outline, though its scallops lose definition where they cross a black band."
+   ],
+   "Regret": [
+    6.0,
+    "A plain lower field works well, but the scalloped peacock silhouette loses its outline if squeezed under the verandah ceiling."
+   ],
+   "Summer": [
+    5.0,
+    "Compact right-side lever limits hot metal, but the wide single lower panel risks checking, deeply carved peacock-feather right pillar weathers unevenly in sun, and dark/ornate side screens add heat."
+   ],
+   "Moisture": [
+    3.0,
+    "Scalloped projecting crown catches wind-driven rain on the right edge, carved peacock-feather pillars meet the mopped floor, and curved decorative side-light grilles create hard-to-dry pockets."
+   ],
+   "Dust": [
+    3.0,
+    "~25 min/wk. Scalloped peacock/vel crown, carved peacock-feather pillars, carved peacock-feather fan in the upper leaf, and curved decorative metalwork in the side-lights all trap windblown dust."
+   ],
+   "Upkeep": [
+    5.0,
+    "Scalloped peacock crown with protruding crest/vel elements and carved peacock-feather pillars are labor-intensive to re-polish and prone to edge chipping; custom curved side-light grilles complicate glass replacement."
+   ],
+   "Tradition": [
+    8.0,
+    "Scalloped Murugan crown with peacocks facing a central *vel* and *seval* flag, peacock-feather pillars, and a carved feather fan high on the leaf; authentic, joyful, and respectfully proportioned."
+   ]
+  },
+  "practical": 5.78,
+  "overall": 5.78
+ },
+ {
+  "no": 36,
+  "id": "MD-05",
+  "name": "Chettinad mansion",
+  "file": "outputs/approved/V1_MD-05.png",
+  "looks": null,
+  "lens": {
+   "Security/use": [
+    3.0,
+    "Stud grid, central swinging ring and hanging side ornament create several contact and snag points."
+   ],
+   "Build/cost": [
+    6.0,
+    "High \u00b7 8\u201312 wk \u00b7 45\u201375 h. Hardest is getting the deep cornice and thick pillars to fit the right wall return. The studded grid, lotus boss and ring add weight to an already substantial leaf."
+   ],
+   "Facade/15 yrs": [
+    7.0,
+    "The straight cornice suits the granite, but brass column feet and closely spaced bosses make the narrow leaf look crowded."
+   ],
+   "Regret": [
+    5.0,
+    "Every studded square has a ledge, and the low brass pillar caps will show mop marks against the walnut finish."
+   ],
+   "Summer": [
+    3.0,
+    "Dense grid of brass studs (kumizh), brass lotus boss, big brass ring handle, and brass pillar caps absorb intense radiant heat on the sun-struck right side and accelerate localized finish breakdown."
+   ],
+   "Moisture": [
+    5.0,
+    "Brass caps at pillar feet can protect teak end-grain from mopping if sealed, but heavy projecting cornice crown, 12 brass studs, and a hanging brass lamp on the open right invite corrosion and bleed."
+   ],
+   "Dust": [
+    2.0,
+    "~28 min/wk. Heavy overhanging cornice crown with a full row of carved lotus buds, thick pillars with carved lotus capitals, 16-box coffered leaf grid with raised brass kumizh studs, brass lotus boss, ring knocker, and a hanging brass lamp on the open right side."
+   ],
+   "Upkeep": [
+    4.0,
+    "Heavy cornice crown with row of lotus buds, thick pillars with brass foot caps (corrode/tarnish from floor mopping), and 12+ brass kumizh studs + heavy ring handle + lotus boss create high hinge load and tedious masking/polishing every cycle."
+   ],
+   "Tradition": [
+    8.0,
+    "Dignified Chettinad heritage door with heavy lotus-bud cornice, central brass lotus, *kumizh* brass studs, and big ring handle; strong ancestral stature for families preferring non-deity grandeur."
+   ]
+  },
+  "practical": 4.78,
+  "overall": 4.78
+ },
+ {
+  "no": 37,
+  "id": "MD-11",
+  "name": "Annapakshi lotus pond",
+  "file": "outputs/approved/V1_MD-11.png",
+  "looks": null,
+  "lens": {
+   "Security/use": [
+    8.0,
+    "Lever and overhead lantern help at night, though the swan panel and stacked rails constrain viewer placement."
+   ],
+   "Build/cost": [
+    7.0,
+    "Medium \u00b7 7\u201310 wk \u00b7 50\u201385 h. Hardest is keeping the paired swan silhouettes consistent across the shallow frieze and jamb work. Repeated side-light ornaments add jig and fitting time."
+   ],
+   "Facade/15 yrs": [
+    8.0,
+    "A low swan frieze gives the right-hand opening a neat cap, while the slender patterned panes may recede at dusk."
+   ],
+   "Regret": [
+    7.0,
+    "The shallow swan frieze and lever are practical, though fine lotus stems behind the bars make the right pane fiddly to wipe."
+   ],
+   "Summer": [
+    9.0,
+    "Framed multi-panel teak leaf with plain lower panels resists splitting, compact lever handle sits on the **shaded left stile** (cool to touch), brass is minimal, and light carving stays high under the verandah shadow."
+   ],
+   "Moisture": [
+    5.0,
+    "Low frieze avoids a deep projecting crown and lower leaf is plain, but carved lotus/swan jambs run all the way to the wet granite floor and ornate side-light screens trap wind-driven dampness."
+   ],
+   "Dust": [
+    5.0,
+    "~15 min/wk. Lower-relief annapakshi crown, lighter lotus-stem jamb carving, and mostly plain lower leaf keep effort moderate, though the carved upper lotus-pond panel and multi-bar side-lights still need weekly brushing."
+   ],
+   "Upkeep": [
+    7.0,
+    "Low-relief annapakshi frieze, light upper lotus-pond carving, plain lower leaf, and minimal brass (simple lever) keep hinge load low and PU re-polishing straightforward; only the decorative side-light grille bars add minor glass-service friction."
+   ],
+   "Tradition": [
+    7.0,
+    "Gentle *annapakshi* swans and lotus-pond scene high on the leaf with light lotus-stem jambs; tasteful and auspicious, though the low frieze has less ceremonial presence than Gaja Lakshmi or Chettinad crowns."
+   ]
+  },
+  "practical": 7.0,
+  "overall": 7.0
+ }
+]
