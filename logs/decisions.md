@@ -77,3 +77,4 @@
 - Codex critics (low): E security/daily use (sol), G build/cost (sol), H facade/timelessness (astra), I mix-and-match (sol), J regret test (astra).
 - Quota before: codex weekly used 1% (left 99%).
 - 17 Dec: critique merged (10 lenses). Recommendation: #7 L10 Lakshmi crown + framed leaf + plain jamb feet + lever + G2 glass; tracks devotional/showpiece/calm; avoid Chettinad PLUS, Murugan PLUS, L03, D02. Page research/critique/index.html (linked from home). Antigravity reported workers ran on gemini-flash-worker-agy.
+- 17 Dec: parts library parts/index.html (top 10 doors, crowns, jambs, leaves, centrepieces, handles; 8 glass) with tap-to-pick recipe codes; thumbnails only.
