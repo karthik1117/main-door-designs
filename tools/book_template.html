@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Main Door Design Book</title>
+<style>
+:root{--bg:#f6f2ea;--card:#fffdf8;--ink:#2a211a;--muted:#75695c;--line:#e2d8c8;--accent:#8a3d1c;--accent-ink:#fff;--chip:#efe6d6;--good:#1f7a45;--bad:#b3541e;--shadow:0 1px 2px rgba(60,40,20,.08),0 6px 18px rgba(60,40,20,.06)}
+@media (prefers-color-scheme:dark){:root{--bg:#171411;--card:#211d19;--ink:#efe8dd;--muted:#a89c8c;--line:#3a332b;--accent:#e0a064;--accent-ink:#1c140c;--chip:#2e2822;--good:#7fd19b;--bad:#f0a070;--shadow:none}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+header{padding:22px 16px 8px;max-width:1280px;margin:0 auto}
+h1{font:600 clamp(24px,5vw,34px)/1.15 Georgia,"Times New Roman",serif;margin:0 0 6px;letter-spacing:.2px}
+.sub{color:var(--muted);margin:0;max-width:70ch}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;max-width:1280px;margin:0 auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer;white-space:nowrap}
+.tab small{color:var(--muted);margin-left:6px;font-variant-numeric:tabular-nums}
+.tab.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.tab.on small{color:inherit;opacity:.8}
+main{max-width:1280px;margin:0 auto;padding:16px 16px 80px}
+.rhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:8px 0 4px}
+.rhead h2{font:600 24px/1.2 Georgia,serif;margin:0}
+.rhead .date{color:var(--muted)}
+.note{color:var(--muted);margin:0 0 14px;max-width:80ch}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.f{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+.f.on{background:var(--chip);border-color:var(--accent);font-weight:600}
+h3.sec{font:600 14px/1.3 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:26px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.group{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 16px;box-shadow:var(--shadow)}
+.group.rec{border-color:var(--accent)}
+.ghead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:4px}
+.gid{font:600 13px/1 ui-monospace,Menlo,monospace;background:var(--chip);border-radius:6px;padding:5px 7px}
+.gname{font:600 19px/1.25 Georgia,serif}
+.chip{font-size:12.5px;border-radius:999px;padding:3px 9px;background:var(--chip);color:var(--ink)}
+.chip.star{background:var(--accent);color:var(--accent-ink)}
+.desc{color:var(--muted);font-size:14px;margin:6px 0 0}
+.desc summary{cursor:pointer;color:var(--accent);list-style:none}
+.desc summary::-webkit-details-marker{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+@media (min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}}
+.pic{position:relative;border:0;padding:0;background:var(--chip);border-radius:10px;overflow:hidden;cursor:zoom-in;text-align:left;color:inherit;font:inherit;display:flex;flex-direction:column}
+.pic img{display:block;width:100%;height:auto;aspect-ratio:var(--ar);object-fit:cover;background:var(--chip)}
+.pic.hero{grid-column:span 2;grid-row:span 2}
+.cap{padding:6px 8px 8px;font-size:12.5px;line-height:1.3;display:flex;gap:6px;align-items:flex-start}
+.dot{flex:0 0 auto;width:9px;height:9px;border-radius:50%;margin-top:4px;background:var(--muted)}
+.dot.ok{background:var(--good)}.dot.no{background:var(--bad)}
+.empty{color:var(--muted);padding:30px 0}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(12,9,6,.94);display:none;flex-direction:column;color:#f3ece2}
+#lb.on{display:flex}
+#lbtop{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:14px}
+#lbtop .sp{flex:1}
+#lb button,#lb a.btn{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:8px;padding:9px 13px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
+#lbimg{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;position:relative;touch-action:pan-y}
+#lbimg img{max-width:100%;max-height:100%;object-fit:contain}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);font-size:26px!important;padding:14px 16px!important}
+#prev{left:8px}#next{right:8px}
+#lbcap{padding:10px 16px 18px;font-size:14.5px;line-height:1.4;max-width:900px;margin:0 auto;width:100%}
+#lbcap b{font-weight:600}
+#lbcap .st{display:inline-block;margin-right:8px}
+.lead{font-size:17px;max-width:70ch;margin:6px 0 10px}
+.status{border:1px solid var(--line);border-left:4px solid var(--bad);background:var(--card);border-radius:8px;padding:10px 12px;font-size:14px;margin:0 0 16px;max-width:80ch}
+.pick{display:grid;gap:14px}
+@media (min-width:820px){.pick{grid-template-columns:minmax(260px,340px) 1fr}}
+.pick .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:start}
+.pick .shots .pic.big{grid-column:1/-1}
+.role{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.verdict{margin:4px 0 10px}
+.sc{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:0 0 10px}
+@media (min-width:420px){.sc{grid-template-columns:repeat(5,1fr)}}
+.sc div{background:var(--chip);border-radius:8px;padding:6px 8px;font-size:12px;line-height:1.25;color:var(--muted)}
+.sc b{display:block;font-size:19px;color:var(--ink);font-variant-numeric:tabular-nums}
+.sc .one b::after{content:"*";font-size:12px;color:var(--muted);margin-left:1px}
+.pc{display:grid;gap:10px;margin:0 0 8px}
+@media (min-width:620px){.pc{grid-template-columns:1fr 1fr}}
+.pc h4,.chg h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.pc .good h4{color:var(--good)}.pc .bad h4{color:var(--bad)}
+.pc ul{margin:0;padding-left:18px;font-size:14.5px}.pc li{margin:0 0 5px}
+.chg{border-top:1px solid var(--line);padding-top:8px;font-size:14.5px}
+.meta{color:var(--muted);font-size:13.5px;margin:6px 0 0}
+.rowc{display:grid;grid-template-columns:76px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.rowc:first-child{border-top:0}
+.rowc .pic{border-radius:8px}.rowc .pic img{aspect-ratio:1/1.2}
+.rowc p{margin:2px 0 0;font-size:14.5px}
+.mix{font-size:14.5px}.mix p{margin:6px 0}
+.prompt{background:var(--chip);border-radius:8px;padding:10px;font-size:13.5px;line-height:1.45;white-space:pre-wrap;margin:6px 0}
+.copy{border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table.t{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+table.t th,table.t td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.t th:first-child,table.t td:first-child{text-align:left;position:sticky;left:0;background:var(--card);white-space:normal;min-width:150px}
+table.t th{font-weight:600;color:var(--muted);font-size:12.5px}
+table.t tr.s td{font-weight:600}
+.quick{list-style:none;margin:0 0 6px;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;max-width:720px}
+.quick li{border-top:1px solid var(--line)}.quick li:first-child{border-top:0}
+.quick a{display:grid;grid-template-columns:54px 1fr auto;gap:10px;align-items:center;padding:8px 12px 8px 8px;color:inherit;text-decoration:none}
+.quick img{width:54px;height:66px;object-fit:cover;border-radius:6px;display:block}
+.quick b{display:block;color:var(--ink);font:600 16px/1.25 Georgia,serif}.quick span{font-size:13px;color:var(--muted)}.quick em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}
+.lib{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:700px){.lib{grid-template-columns:repeat(3,1fr)}}@media (min-width:1050px){.lib{grid-template-columns:repeat(5,1fr)}}
+.li{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.li.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.zb{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--chip);border:0;padding:0;cursor:zoom-in;display:block;width:100%}
+.zb img{width:100%;height:100%;object-fit:cover;display:block}
+.zb.border img{transform:scale(4.5);transform-origin:15% 55%}.zb.door img{transform:scale(1.9);transform-origin:38% 52%}.zb.head img{transform:scale(2.7);transform-origin:50% 23%}
+.rk{position:absolute;left:6px;top:6px;background:var(--accent);color:var(--accent-ink);font:700 13px/1 system-ui;border-radius:999px;padding:5px 8px}
+.li .b{padding:8px 9px 10px;font-size:13px;line-height:1.35;flex:1;display:flex;flex-direction:column;gap:4px}
+.li .tt{font:600 14.5px/1.25 Georgia,serif}.li .cd{color:var(--muted);font-size:12px}.li .cn{color:var(--bad)}
+.use{margin-top:auto;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:6px 8px;font:inherit;font-size:13px;cursor:pointer}
+.li.sel .use{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.bld{display:grid;gap:10px;max-width:760px}.bld label{font-size:13px;color:var(--muted);display:block}
+.bld select{width:100%;font:inherit;font-size:15px;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:14.5px}.chk input{margin-top:4px;width:18px;height:18px}
+ul.plain{margin:0;padding-left:18px;font-size:14.5px;max-width:85ch}ul.plain li{margin:0 0 6px}
+footer{max-width:1280px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:13.5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Main Door Design Book</h1>
+  <p class="sub" id="sub"></p>
+</header>
+<nav><div class="tabs" id="tabs"></div></nav>
+<main id="main"></main>
+<footer id="foot"></footer>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Picture viewer">
+  <div id="lbtop"><span id="lbcount"></span><span class="sp"></span><a class="btn" id="lbfull" target="_blank" rel="noopener">Full size</a><button id="lbclose" aria-label="Close">Close ✕</button></div>
+  <div id="lbimg"><button class="arrow" id="prev" aria-label="Previous picture">‹</button><img id="lbi" alt=""><button class="arrow" id="next" aria-label="Next picture">›</button></div>
+  <div id="lbcap"></div>
+</div>
+<script src="data.js"></script>
+<script src="picks.js"></script>
+<script>
+const S=window.SITE,$=q=>document.querySelector(q);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let cur=null,filter='all',list=[],idx=0;
+$('#sub').textContent=`Every picture made for the main door so far: ${S.total} pictures in ${S.rounds.length} sets, newest first. Start with Best picks, or tap a round. Tap any picture to see it large.`;
+$('#foot').textContent=`Pictures are computer-drawn design studies, not photographs of finished work. Sizes come from the drawings, never from a picture. Updated ${S.generated}.`;$('#foot').insertAdjacentHTML('beforeend',' · <a href="hub.html">Older pages: gallery, carpenter briefs, critic reports</a>');
+const tabs=$('#tabs');const P=window.PICKS;
+if(P){const b=document.createElement('button');b.className='tab';b.dataset.k='picks';b.innerHTML='★ Best picks<small>'+P.shortlist.length+'</small>';b.onclick=()=>{location.hash='picks'};tabs.appendChild(b);
+ if(P.library){const c=document.createElement('button');c.className='tab';c.dataset.k='parts';c.innerHTML='Top 10s and parts<small>'+P.library.groups.reduce((n,g)=>n+g.items.length,0)+'</small>';c.onclick=()=>{location.hash='parts'};tabs.appendChild(c)}}
+S.rounds.forEach(r=>{const b=document.createElement('button');b.className='tab';b.dataset.k=r.key;b.innerHTML=`${esc(r.title)}<small>${r.count}</small>`;b.onclick=()=>{location.hash=r.key};tabs.appendChild(b)});
+function show(im){return filter==='all'||(filter==='ok'&&im.ok===true)||(filter==='main'&&im._main)}
+function pbtn(code,name,im,cls){const n=list.push({im:{f:im.f,l:im.l,d:'',ok:null},g:{id:code,name}})-1;
+  return `<button class="pic ${cls||''}" data-n="${n}" style="--ar:${cls==='big'?'4/5':'1/1'}"><img loading="lazy" decoding="async" src="${esc(im.t)}" alt="${esc(code+' '+im.l)}"><span class="cap"><span>${esc(im.l)}</span></span></button>`}
+function scores(d){return `<div class="sc">${P.lenses.map(([k,t])=>{const e=d.scores[k];return `<div class="${e.n===1?'one':''}"><b>${e.v==null?'–':e.v}</b>${esc(t)}</div>`}).join('')}</div>`}
+function renderPicks(){
+  tabs.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.k==='picks'));
+  list=[];let h=`<div class="rhead"><h2>Best picks</h2><span class="date">Critique of ${P.table.length} doors · updated ${esc(P.updated)}</span></div><p class="lead">${esc(P.headline)}</p><p class="note">${esc(P.intro)}</p><p class="status">${esc(P.status)}</p>`;
+  h+='<h3 class="sec">The seven to consider, in short</h3><ol class="quick">'+P.shortlist.map(d=>`<li><a href="#picks" data-j="p-${esc(d.code)}"><img src="${esc(d.imgs[0].t)}" alt=""><span><b>${esc(d.name)}</b>${esc(d.role)} · ${esc(d.code)}</span><em>${d.overall}</em></a></li>`).join('')+'</ol><p class="meta">The number is the average score out of 10. Tap a row for the pros and cons.</p>';
+  h+='<h3 class="sec">The shortlist: designs to consider</h3>';
+  P.shortlist.forEach((d,i)=>{
+    
+    h+=`<section id="p-${esc(d.code)}" class="group${i===0?' rec':''}" style="scroll-margin-top:70px"><div class="pick"><div class="shots">${d.imgs.map((im,j)=>pbtn(d.code,d.name,im,j===0?'big':'')).join('')}</div><div>
+    <div class="role">${i+1}. ${esc(d.role)}</div><div class="ghead"><span class="gid">${esc(d.code)}</span><span class="gname">${esc(d.name)}</span><span class="chip">Average ${d.overall}</span></div>
+    <p class="verdict">${esc(d.verdict)}</p>${scores(d)}
+    <div class="pc"><div class="good"><h4>Good</h4><ul>${d.pros.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="bad"><h4>Watch out</h4><ul>${d.cons.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
+    <div class="chg"><h4>Change before building</h4>${esc(d.change)}</div>
+    <p class="meta">Dusting: about ${esc(d.clean)} (critic's estimate)</p>
+    <details class="desc"><summary>What this design is</summary>${esc(d.desc)}</details></div></div></section>`});
+  const rows=(arr)=>`<section class="group">${arr.map(d=>`<div class="rowc">${pbtn(d.code,d.name,d.imgs[0])}<div><div class="ghead"><span class="gid">${esc(d.code)}</span><span class="gname" style="font-size:16px">${esc(d.name)}</span><span class="chip">Average ${d.overall}</span></div><p>${esc(d.why)}</p></div></div>`).join('')}</section>`;
+  h+='<h3 class="sec">Also worth a look</h3>'+rows(P.also);
+  h+='<h3 class="sec">Do not build as drawn</h3>'+rows(P.avoid);
+  h+='<h3 class="sec">Best parts to mix</h3><section class="group">'+P.parts.map(x=>`<div class="rowc">${pbtn(x.code,x.name,x.img)}<div><div class="ghead"><span class="gname" style="font-size:16px">${esc(x.part)}</span><span class="gid">${esc(x.code)}</span><span class="chip">${esc(x.name)}</span></div><p>${esc(x.why)}</p></div></div>`).join('')+'</section>';
+  h+='<h3 class="sec">Mixes to try on your phone</h3><p class="note">Copy a prompt into an image app. To see it in your own room, attach a photo of your front door and add: "Edit this photo. Keep the walls, granite, steps and everything else unchanged."</p>';
+  P.hybrids.forEach((x,i)=>{h+=`<section class="group mix"><div class="role">${esc(x.tag)}</div><div class="ghead"><span class="gname">${esc(x.name)}</span>${x.from.map(c=>`<span class="gid">${esc(c)}</span>`).join('')}</div><p>${esc(x.what)}</p><div class="prompt" id="pr${i}">${esc(x.prompt)}</div><button class="copy" data-c="pr${i}">Copy prompt</button></section>`});
+  h+=`<h3 class="sec">All ${P.table.length} doors, scored</h3><div class="tw"><table class="t"><tr><th>Design</th><th>Avg</th>${P.lenses.map(([k,t])=>`<th>${esc(t)}</th>`).join('')}</tr>`;
+  const sl=new Set(P.shortlist.map(d=>d.code));
+  P.table.forEach(d=>{h+=`<tr class="${sl.has(d.code)?'s':''}"><td>${esc(d.code)} ${esc(d.name)}${sl.has(d.code)?' ★':''}</td><td>${d.overall}</td>${P.lenses.map(([k])=>`<td>${d.scores[k].v==null?'–':d.scores[k].v}</td>`).join('')}</tr>`});
+  h+='</table></div><p class="meta">★ = on the shortlist. Each score is the average of the critics who answered that question. The average weighs looks and the practical questions; most questions are about upkeep and building, so plain designs score high. Round 1 designs have no looks score.</p>';
+  h+='<h3 class="sec">Where I overruled or adjusted the critics</h3><ul class="plain">'+P.rulings.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>';
+  h+='<h3 class="sec">What this critique cannot tell you</h3><ul class="plain">'+P.limits.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>';
+  $('#main').innerHTML=h;
+}
+const SEL={};
+function renderParts(){
+  const L=P.library;tabs.querySelectorAll('.tab').forEach(b=>{b.classList.toggle('on',b.dataset.k==='parts');if(b.dataset.k==='parts')b.scrollIntoView({inline:'center',block:'nearest'})});
+  L.groups.forEach(g=>{if(g.items[0].words&&SEL[g.key]==null)SEL[g.key]=0});
+  list=[];let h=`<div class="rhead"><h2>Top 10s and parts</h2><span class="date">updated ${esc(P.updated)}</span></div><p class="lead">${esc(L.intro)}</p>`;
+  h+='<p class="note">Jump to: '+L.groups.map(g=>`<a href="#parts" data-j="g-${g.key}">${esc(g.title.replace(/ \(.*\)/,''))}</a>`).join(' · ')+' · <a href="#parts" data-j="g-extras">Extra ideas</a> · <a href="#parts" data-j="g-build">Build your own</a></p>';
+  L.groups.forEach(g=>{
+    h+=`<h3 class="sec" id="g-${g.key}" style="scroll-margin-top:70px">${esc(g.title)}</h3><p class="note">${esc(g.note)}${g.zoom?' Pictures are zoomed in on the part; tap one to see the whole door.':''}</p><div class="lib">`;
+    g.items.forEach((it,i)=>{const n=list.push({im:{f:it.im.f,l:it.title,d:it.why+(it.con?' Watch out: '+it.con:''),ok:null},g:{id:it.code,name:g.title}})-1;
+      h+=`<div class="li${g.items[0].words&&SEL[g.key]===i?' sel':''}"><button class="zb pic ${it.zoom||''}" data-n="${n}"><img loading="lazy" decoding="async" src="${esc(it.zoom==='border'?it.im.f:it.im.t)}" alt="${esc(it.title)}"><span class="rk">${i+1}</span></button><div class="b"><span class="tt">${esc(it.title)}</span><span class="cd">${esc(it.code)}${it.overall!=null&&g.key==='door'?' · average '+it.overall:''}</span><span>${esc(it.why)}</span>${it.con?`<span class="cn">${esc(it.con)}</span>`:''}${it.words?`<button class="use" data-g="${g.key}" data-i="${i}">${SEL[g.key]===i?'In my design ✓':'Use in my design'}</button>`:''}</div></div>`});
+    h+='</div>'});
+  h+=`<h3 class="sec" id="g-extras" style="scroll-margin-top:70px">Extra ideas from older rounds</h3><p class="note">Small touches the critics wanted to keep from earlier pictures. Look only at the named detail in each picture.</p><div class="lib">`;
+  L.extras.forEach(x=>{const n=list.push({im:{f:x.im.f,l:x.title,d:x.why,ok:null},g:{id:x.code,name:'Extra idea'}})-1;
+    h+=`<div class="li${SEL['x_'+x.key]?' sel':''}"><button class="zb pic" data-n="${n}"><img loading="lazy" src="${esc(x.im.t)}" alt=""></button><div class="b"><span class="tt">${esc(x.title)}</span><span class="cd">${esc(x.code)}</span><span>${esc(x.why)}</span><button class="use" data-x="${x.key}">${SEL['x_'+x.key]?'Added ✓':'Add to my design'}</button></div></div>`});
+  h+='</div>';
+  h+=`<h3 class="sec" id="g-build" style="scroll-margin-top:70px">Build your own door</h3><p class="note">Choose one of each. The prompt below updates as you choose. Paste it into an image app; to see it in your own room, attach a photo of your front door and add: "Edit this photo. Keep the walls, granite, steps and everything else unchanged."</p><div class="bld">`;
+  L.groups.filter(g=>g.items[0].words).forEach(g=>{h+=`<div><label>${esc(g.title.replace(/Top 10 |, ranked| \(.*\)/g,''))}</label><select data-g="${g.key}">${g.items.map((it,i)=>`<option value="${i}"${SEL[g.key]===i?' selected':''}>${i+1}. ${esc(it.title)} (${esc(it.code)})</option>`).join('')}</select></div>`});
+  h+='<div>'+L.extras.map(x=>`<label class="chk"><input type="checkbox" data-xk="${x.key}"${SEL['x_'+x.key]?' checked':''}> ${esc(x.title)}</label>`).join('')+'</div>';
+  h+=`<div class="prompt" id="bp"></div><div><button class="copy" data-c="bp">Copy prompt</button></div></div>`;
+  $('#main').innerHTML=h;updPrompt();
+}
+function updPrompt(){const L=P.library,w={};L.groups.forEach(g=>{if(g.items[0].words)w[g.key]=g.items[SEL[g.key]||0].words});
+  const ex=L.extras.filter(x=>SEL['x_'+x.key]).map(x=>x.words+' ').join('');
+  const t=L.template.replace(/\{(\w+)\}/g,(m,k)=>k==='extras'?ex:(w[k]||''));const e=document.getElementById('bp');if(e)e.textContent=t}
+function render(){
+  if(cur==='parts'&&P&&P.library){renderParts();return}
+  if(cur==='picks'&&P){renderPicks();return}
+  const r=S.rounds.find(x=>x.key===cur)||S.rounds[0];cur=r.key;
+  tabs.querySelectorAll('.tab').forEach(b=>{b.classList.toggle('on',b.dataset.k===cur);if(b.dataset.k===cur)b.scrollIntoView({inline:'center',block:'nearest'})});
+  list=[];let h=`<div class="rhead"><h2>${esc(r.title)}</h2><span class="date">${esc(r.date)}${r.date?' · ':''}${r.count} pictures</span></div><p class="note">${esc(r.note)}</p>`;
+  h+=`<div class="filters">${[['all','All pictures'],['ok','Passed only'],['main','One picture per design']].map(([k,t])=>`<button class="f${filter===k?' on':''}" data-f="${k}">${t}</button>`).join('')}</div>`;
+  let any=false;
+  r.sections.forEach(s=>{
+    let sh='';
+    s.groups.forEach(g=>{
+      g.images.forEach((im,i)=>{im._main=i===0&&!!g.id});
+      const ims=g.images.filter(show);if(!ims.length)return;
+      const cells=ims.map((im,i)=>{const n=list.push({im,g})-1;const hero=i===0&&g.id&&filter!=='main'&&ims.length>2;
+        return `<button class="pic${hero?' hero':''}" data-n="${n}" style="--ar:${im.w}/${im.h}"><img loading="lazy" decoding="async" src="${esc(im.t)}" width="${im.w}" height="${im.h}" alt="${esc((g.id?g.id+' ':'')+im.l)}"><span class="cap"><span class="dot ${im.ok===true?'ok':im.ok===false?'no':''}"></span><span>${esc(im.l)}</span></span></button>`}).join('');
+      sh+=`<section class="group${g.rec?' rec':''}"><div class="ghead">${g.id?`<span class="gid">${esc(g.id)}</span>`:''}<span class="gname">${esc(g.name)}</span>${g.chips.map(c=>`<span class="chip${c==='Recommended'?' star':''}">${esc(c)}</span>`).join('')}</div>${g.desc?`<details class="desc"><summary>What this design is</summary>${esc(g.desc)}</details>`:''}<div class="grid">${cells}</div></section>`;
+    });
+    if(sh){any=true;h+=`<h3 class="sec">${esc(s.title)}</h3>${sh}`}
+  });
+  if(!any)h+='<p class="empty">No pictures match this filter in this round.</p>';
+  $('#main').innerHTML=h;
+}
+$('#main').addEventListener('click',e=>{const j=e.target.closest('[data-j]');if(j){e.preventDefault();const t=document.getElementById(j.dataset.j);if(t)t.scrollIntoView({behavior:'smooth'});return}const u=e.target.closest('.use');if(u){if(u.dataset.x){SEL['x_'+u.dataset.x]=!SEL['x_'+u.dataset.x]}else{SEL[u.dataset.g]=+u.dataset.i}const y=scrollY;renderParts();scrollTo(0,y);return}const cb=e.target.closest('.copy');if(cb){const t=document.getElementById(cb.dataset.c).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{cb.textContent='Copied ✓'},()=>{const r=document.createRange();r.selectNodeContents(document.getElementById(cb.dataset.c));const s=getSelection();s.removeAllRanges();s.addRange(r);cb.textContent='Selected: now copy'});return}const f=e.target.closest('.f');if(f){filter=f.dataset.f;render();return}const p=e.target.closest('.pic');if(p)open(+p.dataset.n)});
+function open(n){idx=n;const {im,g}=list[n];$('#lbi').src=im.f;$('#lbi').alt=(g.id?g.id+' ':'')+im.l;$('#lbfull').href=im.f;
+  $('#lbcount').textContent=`${n+1} of ${list.length}`;
+  const st=im.ok===true?'✅ Passed':im.ok===false?'⚠ Not passed':'';
+  $('#lbcap').innerHTML=`<b>${esc((g.id?g.id+' · ':'')+g.name)}</b> · ${esc(im.l)}<br>${st&&!/Passed|Not passed/.test(im.d)?`<span class="st">${st}</span>`:''}${esc(im.d)}`;
+  $('#lb').classList.add('on');document.body.style.overflow='hidden';
+  const nx=list[n+1];if(nx){const pre=new Image();pre.src=nx.im.f}}
+function close(){$('#lb').classList.remove('on');document.body.style.overflow='';$('#lbi').src=''}
+function step(d){const n=idx+d;if(n>=0&&n<list.length)open(n)}
+$('#lbclose').onclick=close;$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+$('#lbimg').addEventListener('click',e=>{if(e.target.id==='lbimg')close()});
+document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+let tx=null;$('#lbimg').addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+$('#lbimg').addEventListener('touchend',e=>{if(tx==null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>50)step(dx<0?1:-1)},{passive:true});
+$('#main').addEventListener('change',e=>{const t=e.target;if(t.matches('select[data-g]')){SEL[t.dataset.g]=+t.value;document.querySelectorAll(`.use[data-g="${t.dataset.g}"]`).forEach(b=>{const on=+b.dataset.i===SEL[t.dataset.g];b.textContent=on?'In my design ✓':'Use in my design';b.closest('.li').classList.toggle('sel',on)});updPrompt()}if(t.matches('input[data-xk]')){SEL['x_'+t.dataset.xk]=t.checked;updPrompt()}});
+function route(){const k=location.hash.slice(1);cur=(P&&P.library&&k==='parts')?'parts':(P&&(k==='picks'||!k))?'picks':S.rounds.some(r=>r.key===k)?k:S.rounds[0].key;render();window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
