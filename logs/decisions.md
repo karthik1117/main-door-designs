@@ -78,3 +78,6 @@
 - Quota before: codex weekly used 1% (left 99%).
 - 17 Dec: critique merged (10 lenses). Recommendation: #7 L10 Lakshmi crown + framed leaf + plain jamb feet + lever + G2 glass; tracks devotional/showpiece/calm; avoid Chettinad PLUS, Murugan PLUS, L03, D02. Page research/critique/index.html (linked from home). Antigravity reported workers ran on gemini-flash-worker-agy.
 - 17 Dec: parts library parts/index.html (top 10 doors, crowns, jambs, leaves, centrepieces, handles; 8 glass) with tap-to-pick recipe codes; thumbnails only.
+
+## 17 Dec 2026: Main Door Design Book
+- Owner could not open the link (my reply had a typo: karthik1717). Rebuilt the home page as a phone-first design book modelled on the owner's pooja-room book: Best picks (7 shortlist, also, avoid, best parts, 5 mixes with copyable prompts, full score table), Top 10s and parts with a build-your-own prompt, and every round (552 pictures as phone-sized JPGs in img/ and th/). Old home kept as hub.html. Built by tools/build_book.py with tools/book_template.html. First Pages build errored (duration 0, transient); a re-requested build succeeded.
